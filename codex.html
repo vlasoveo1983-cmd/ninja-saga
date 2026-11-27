@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Кодекс ниндзя в интерактивной саге «Ниндзя японских свечей»: свод знаний о свечах, трендах, уровнях, паттернах, ложных пробоях и управлении рисками."
+        data-ru="Кодекс ниндзя в интерактивной саге «Ниндзя японских свечей»: свод знаний о свечах, трендах, уровнях, паттернах, ложных пробоях и управлении рисками."
+        data-en="Ninja Codex in Ninja of Japanese Candlesticks: core knowledge on candlesticks, trends, levels, patterns, false breakouts, and risk management.">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312151f'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23ffd700' stroke-width='3'/%3E%3Cpath d='M22 38 L32 22 L42 38 Z' fill='%234fc3f7'/%3E%3C/svg%3E">
+    <title data-ru="Кодекс ниндзя — Ниндзя японских свечей" data-en="Ninja Codex — Ninja of Japanese Candlesticks">
+        Кодекс ниндзя — Ниндзя японских свечей</title>
+    <link rel="stylesheet" href="css/style.css?v=11">
+    <link rel="stylesheet" href="css/saga-typography-highlights.css?v=11">
+</head>
+
+<body class="bg-main">
+
+    <header>
+        <div class="header-controls">
+            <button id="btn-back" class="music-btn" title="На главную" type="button"></button>
+            <button id="music-toggle" class="music-btn" title="Вкл/Выкл музыку" type="button">🔊</button>
+            <div class="lang-switch" id="lang-switch-container">
+                <button id="btn-ru" class="active" type="button">RU</button>
+                <button id="btn-en" type="button">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="screen active">
+        <div id="codex-root" class="codex-container"></div>
+    </main>
+
+    <audio id="bg-music">
+        <source src="audio/music-menu.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Звук клика -->
+    <audio id="click-sound" src="audio/click.mp3" preload="auto"></audio>
+
+    <script src="js/codex.js?v=11"></script>
+
+    <!-- Скрипт для звука -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const clickSound = document.getElementById('click-sound');
+
+            if (clickSound) {
+                document.body.addEventListener('click', (e) => {
+                    const targetButton = e.target.closest('button, .btn-start, .character-card, .clan-card');
+
+                    if (targetButton && !targetButton.disabled) {
+                        const bgMusic = document.getElementById('bg-music');
+                        if (bgMusic) clickSound.volume = bgMusic.volume;
+
+                        clickSound.currentTime = 0;
+                        clickSound.play().catch(err => console.log('Звук заблокирован браузером:', err));
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
