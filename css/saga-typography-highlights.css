@@ -617,7 +617,7 @@ button.btn-reset:hover {
 .test-chart {
     display: block;
     width: auto;
-    max-width: min(92vw, 960px);
+    max-width: min(100%, 960px);
     max-height: clamp(270px, 44vh, 430px);
     height: auto;
     object-fit: contain;
@@ -632,7 +632,7 @@ button.btn-reset:hover {
 .practice-img {
     display: block;
     width: auto;
-    max-width: min(92vw, 960px);
+    max-width: min(100%, 960px);
     max-height: clamp(270px, 44vh, 430px);
     height: auto;
     object-fit: contain;
