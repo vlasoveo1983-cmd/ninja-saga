@@ -592,6 +592,12 @@ function initMainPage() {
     if (Audio.isUserMuted()) Audio.setMutedMusicUI();
 
     const params = new URLSearchParams(window.location.search);
+    if (params.get('openSelection') === 'true' || window.location.hash === '#screen-selection') {
+        showCharacterSelect();
+        if (window.history && window.history.replaceState) {
+            window.history.replaceState({}, document.title, window.location.pathname);
+        }
+    }
     if (params.get('openMap') === 'true') {
         if (!localStorage.getItem('playerGender')) showCharacterSelect();
         openMap();

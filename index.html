@@ -222,7 +222,7 @@
                 <button class="btn-start" id="btn-scrolls-map" onclick="window.location.href='index.html?openMap=true'"
                     type="button">Карта Мира</button>
                 <button class="btn-start" id="btn-scrolls-close"
-                    onclick="document.getElementById('scroll-modal').classList.remove('active'); if (typeof showScreen === 'function') { showScreen('screen-selection'); setBodyBg('bg-main'); }"
+                    onclick="document.getElementById('scroll-modal').classList.remove('active'); if (typeof showCharacterSelect === 'function') showCharacterSelect();"
                     type="button">Закрыть</button>
             </div>
         </div>
