@@ -452,11 +452,7 @@ document.addEventListener('keydown', function (e) {
             localStorage.setItem(seenKey, '1');
             setTimeout(function () {
                 if (window.__CHAPTER_INTRO_STARTED__) return;
-                playCutscene(sceneKey, function () {
-                    if (typeof window.applySagaHighlightsToDom === 'function') {
-                        window.applySagaHighlightsToDom(document);
-                    }
-                });
+                playCutscene(sceneKey);
             }, 120);
         }
     });

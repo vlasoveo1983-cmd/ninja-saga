@@ -25,5 +25,18 @@
         }
     }
 
-    global.I18n = { getLang, setLang, applyHeadLanguage };
+    function applyTextPatch(obj, pairs) {
+        if (typeof obj === 'string') {
+            for (var i = 0; i < pairs.length; i++) {
+                obj = obj.split(pairs[i][0]).join(pairs[i][1]);
+            }
+            return obj;
+        }
+        if (obj && typeof obj === 'object') {
+            for (var k in obj) { obj[k] = applyTextPatch(obj[k], pairs); }
+        }
+        return obj;
+    }
+
+    global.I18n = { getLang, setLang, applyHeadLanguage, applyTextPatch };
 })(window);
