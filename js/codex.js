@@ -5,67 +5,7 @@
    ========================================= */
 
 function decorateCodexDom(root) {
-    if (!root || !document.createTreeWalker) return;
-
-    // Исключаем заголовки (h1-h6) из обработки, чтобы они не ломались
-    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
-        acceptNode: function (node) {
-            // Если родительский элемент — заголовок или внутри кнопки, пропускаем его
-            if (node.parentNode && /^(H1|H2|H3|H4|H5|H6|BUTTON|A)$/i.test(node.parentNode.tagName)) {
-                return NodeFilter.FILTER_REJECT;
-            }
-            return NodeFilter.FILTER_ACCEPT;
-        }
-    });
-
-    var rules = [
-        [/Master\s+Kenji|Мастер\s+Кенджи|Мастер\s+Кендзи/gi, 'lore-master lore-dragon'],
-        [/Master\s+Saito|Мастер\s+Сайто/gi, 'lore-master lore-snake'],
-        [/Master\s+Toru|Мастер\s+Тору/gi, 'lore-master lore-bull'],
-        [/Master\s+Ryu|Мастер\s+Рю/gi, 'lore-master lore-bear'],
-        [/Master\s+Kuro|Мастер\s+Куро/gi, 'lore-master lore-raven'],
-        [/Master\s+Haku|Мастер\s+Хаку/gi, 'lore-master lore-rhino'],
-        [/Dragon Clan|Клан Дракона|Dragon|Дракон/gi, 'lore-clan lore-dragon'],
-        [/Snake Clan|Клан Змей|Клан Змеи|Snake|Змея|Змеи|Змей/gi, 'lore-clan lore-snake'],
-        [/Bull Clan|быка|быков|Клан Быков|Быков|Клан Быка|Bull|Бык|Быки|Быков/gi, 'lore-clan lore-bull'],
-        [/Bear Clan|Клан Медведей|Клан Медведя|Bear|Медведь|Медведи|Медведей/gi, 'lore-clan lore-bear'],
-        [/Raven Clan|Клан Ворона|Ворона|Raven|Ворон/gi, 'lore-clan lore-raven'],
-        [/Rhino Clan|Клан Носорога|Rhino|Носорог/gi, 'lore-clan lore-rhino'],
-        [/Shadow Clan|Клан Теней|Теневой замок|Тень рынка|Теневой клан|Теневым кланом|Теневого клана/gi, 'lore-clan lore-shadow'],
-        [/(?<![\p{L}])(?:Ren|Рен)(?![\p{L}])/giu, 'lore-hero lore-ren'],
-        [/(?<![\p{L}])(?:Yuki|Юки)(?![\p{L}])/giu, 'lore-hero lore-yuki']
-    ];
-
-    var nodes = [];
-    while (walker.nextNode()) nodes.push(walker.currentNode);
-
-    nodes.forEach(function (node) {
-        var original = node.nodeValue;
-        var matches = [];
-        rules.forEach(function (rule) {
-            rule[0].lastIndex = 0;
-            var match;
-            while ((match = rule[0].exec(original)) !== null) {
-                matches.push({ start: match.index, end: match.index + match[0].length, value: match[0], cls: rule[1] });
-                if (!match[0].length) rule[0].lastIndex++;
-            }
-        });
-        matches.sort(function (a, b) { return a.start - b.start || (b.end - a.end); });
-        if (!matches.length) return;
-        var fragment = document.createDocumentFragment();
-        var cursor = 0;
-        matches.forEach(function (m) {
-            if (m.start < cursor) return;
-            if (m.start > cursor) fragment.appendChild(document.createTextNode(original.slice(cursor, m.start)));
-            var span = document.createElement('span');
-            span.className = m.cls;
-            span.textContent = m.value;
-            fragment.appendChild(span);
-            cursor = m.end;
-        });
-        if (cursor < original.length) fragment.appendChild(document.createTextNode(original.slice(cursor)));
-        if (node.parentNode) node.parentNode.replaceChild(fragment, node);
-    });
+    SagaHighlight.applyToDom(root);
 }
 
 window.CODEX_DATA = {
@@ -634,71 +574,13 @@ window.CODEX_DATA = {
 };
 
 (function () {
-    const SAVE_VERSION_CODEX = 1;
-    let lang = localStorage.getItem('gameLang') || 'ru';
+    let lang = I18n.getLang();
     const root = document.getElementById('codex-root');
-    const bgMusic = document.getElementById('bg-music');
-    const musicToggle = document.getElementById('music-toggle');
-    let isMusicPlaying = false;
-
-    function checkSaveVersionCodex() {
-        try {
-            const rawVersion = localStorage.getItem('save_version');
-            if (rawVersion === null) {
-                localStorage.setItem('save_version', String(SAVE_VERSION_CODEX));
-                return;
-            }
-            const parsedVersion = Number(rawVersion);
-            if (!Number.isFinite(parsedVersion) || parsedVersion < SAVE_VERSION_CODEX) {
-                localStorage.removeItem('scroll_shield');
-                localStorage.setItem('save_version', String(SAVE_VERSION_CODEX));
-            }
-        } catch (_) { }
-    }
-
-    function getSavedVolumeCodex() {
-        try {
-            const v = parseFloat(localStorage.getItem('gameVolume') || '0.4');
-            return Number.isFinite(v) ? Math.min(1, Math.max(0, v)) : 0.4;
-        } catch (_) {
-            return 0.4;
-        }
-    }
-
-    function setMutedMusicUI() {
-        isMusicPlaying = false;
-        if (musicToggle) {
-            musicToggle.innerText = '🔇';
-            musicToggle.classList.add('muted');
-        }
-    }
-
-    function attachMusicErrorHandler() {
-        if (!bgMusic || bgMusic.dataset.errorFallbackAttached === 'true') return;
-        bgMusic.dataset.errorFallbackAttached = 'true';
-        bgMusic.addEventListener('error', () => {
-            try {
-                bgMusic.pause();
-                bgMusic.removeAttribute('src');
-                bgMusic.load();
-            } catch (_) { }
-            setMutedMusicUI();
-        });
-    }
-
-    function applyHeadMeta(l) {
-        const normalized = l === 'en' ? 'en' : 'ru';
-        document.documentElement.lang = normalized;
-        const descEl = document.querySelector('meta[name="description"]');
-        if (descEl && descEl.dataset && descEl.dataset[normalized]) {
-            descEl.setAttribute('content', descEl.dataset[normalized]);
-        }
-    }
 
     function render() {
         const d = window.CODEX_DATA[lang];
-        document.title = d.ui.docTitle;
-        applyHeadMeta(lang);
+        const descEl = document.querySelector('meta[name="description"]');
+        I18n.applyHeadLanguage(null, descEl ? { ru: descEl.dataset.ru, en: descEl.dataset.en } : null, d.ui.docTitle);
         const unlocked = localStorage.getItem('codex_unlocked') === 'true';
 
         let html = '';
@@ -801,9 +683,8 @@ window.CODEX_DATA = {
     }
 
     function setLang(l) {
-        lang = l === 'en' ? 'en' : 'ru';
-        localStorage.setItem('gameLang', lang);
-        applyHeadMeta(lang);
+        I18n.setLang(l);
+        lang = I18n.getLang();
         document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
         document.getElementById('btn-en').classList.toggle('active', lang === 'en');
         const bb = document.getElementById('btn-back');
@@ -815,54 +696,14 @@ window.CODEX_DATA = {
         render();
     }
 
-    function ensureMusic() {
-        if (bgMusic && !isMusicPlaying) {
-            attachMusicErrorHandler();
-            if (!bgMusic.getAttribute('src')) return;
-            bgMusic.volume = getSavedVolumeCodex();
-            bgMusic.play().then(() => {
-                isMusicPlaying = true;
-                if (musicToggle) {
-                    musicToggle.classList.remove('muted');
-                    musicToggle.innerText = '🔊';
-                }
-            }).catch(() => {
-                setMutedMusicUI();
-            });
-        }
-    }
-
-    if (musicToggle) {
-        musicToggle.addEventListener('click', () => {
-            if (!bgMusic) return;
-            if (isMusicPlaying) {
-                bgMusic.pause();
-                musicToggle.classList.add('muted');
-                musicToggle.innerText = '🔇';
-                isMusicPlaying = false;
-            } else {
-                attachMusicErrorHandler();
-                if (!bgMusic.getAttribute('src')) return;
-                bgMusic.volume = getSavedVolumeCodex();
-                bgMusic.play().then(() => {
-                    musicToggle.classList.remove('muted');
-                    musicToggle.innerText = '🔊';
-                    isMusicPlaying = true;
-                }).catch(() => {
-                    setMutedMusicUI();
-                });
-            }
-        });
-    }
-
     document.getElementById('btn-back').addEventListener('click', () => {
         window.location.href = 'index.html#screen-selection';
     });
     document.getElementById('btn-ru').addEventListener('click', () => setLang('ru'));
     document.getElementById('btn-en').addEventListener('click', () => setLang('en'));
 
-    checkSaveVersionCodex();
-    attachMusicErrorHandler();
-    document.addEventListener('click', ensureMusic, { once: true });
+    Storage.checkSaveVersion();
+    Audio.initAudio();
+    document.addEventListener('click', () => Audio.ensureMusic(), { once: true });
     setLang(lang);
 })();

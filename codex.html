@@ -40,28 +40,12 @@
     <!-- Звук клика -->
     <audio id="click-sound" src="audio/click.mp3" preload="auto"></audio>
 
-    <script src="js/codex.js?v=11"></script>
+    <script src="js/core/storage.js"></script>
+    <script src="js/core/audio.js"></script>
+    <script src="js/core/i18n.js"></script>
+    <script src="js/core/saga-highlight.js"></script>
+    <script src="js/codex.js?v=12"></script>
 
-    <!-- Скрипт для звука -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const clickSound = document.getElementById('click-sound');
-
-            if (clickSound) {
-                document.body.addEventListener('click', (e) => {
-                    const targetButton = e.target.closest('button, .btn-start, .character-card, .clan-card');
-
-                    if (targetButton && !targetButton.disabled) {
-                        const bgMusic = document.getElementById('bg-music');
-                        if (bgMusic) clickSound.volume = bgMusic.volume;
-
-                        clickSound.currentTime = 0;
-                        clickSound.play().catch(err => console.log('Звук заблокирован браузером:', err));
-                    }
-                });
-            }
-        });
-    </script>
 </body>
 
 </html>

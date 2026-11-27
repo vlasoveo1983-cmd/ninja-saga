@@ -78,6 +78,34 @@
         }
     }
 
+    function openModal(id) {
+        const m = $(id);
+        if (m) m.classList.add('active');
+        return m;
+    }
+
+    function closeModal(id) {
+        const m = $(id);
+        if (m) m.classList.remove('active');
+    }
+
+    function styleCertificateButton(btn) {
+        btn.id = 'btn-get-certificate';
+        btn.className = 'btn-start';
+        btn.style.borderColor = '#FFD700';
+        btn.style.background = 'linear-gradient(135deg, rgba(58, 50, 30, 0.97) 0%, rgba(22, 25, 36, 0.99) 100%)';
+        btn.innerText = (global.I18n && I18n.getLang() === 'en')
+            ? '🏆 Get Master Certificate'
+            : '🏆 Получить сертификат Мастера';
+    }
+
+    function createCertificateButton(onClick) {
+        const btn = document.createElement('button');
+        styleCertificateButton(btn);
+        btn.onclick = onClick;
+        return btn;
+    }
+
     function shuffleArray(array) {
         for (let i = array.length - 1; i > 0; i--) {
             const j = Math.floor(Math.random() * (i + 1));
@@ -89,6 +117,8 @@
     global.UI = {
         $, showScreen, setBodyBg, setImgSafe,
         collapseExpandedCharts, initChartZoomToggle,
+        openModal, closeModal,
+        styleCertificateButton, createCertificateButton,
         shuffleArray, setScreenChangeHook
     };
 })(window);

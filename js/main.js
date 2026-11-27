@@ -5,6 +5,7 @@
 
 const S = Storage;
 const $ = UI.$;
+const { openModal, closeModal, styleCertificateButton } = UI;
 
 const translations = {
     ru: {
@@ -302,7 +303,7 @@ function applyLanguage() {
 
 function updateSlideText() {
     const t = getT();
-    const dec = (typeof decorateSagaText === 'function') ? decorateSagaText : (s => s);
+    const dec = decorateSagaText;
     const textEl = $('prologue-text');
     const btnNext = $('btn-next-slide');
     if (!textEl) return;
@@ -403,13 +404,7 @@ function syncScrollModalCertificateButton() {
     if (typeof showCertificate !== 'function') return;
 
     const btn = existingBtn || document.createElement('button');
-    btn.id = 'btn-get-certificate';
-    btn.className = 'btn-start';
-    btn.style.borderColor = '#FFD700';
-    btn.style.background = 'linear-gradient(135deg, rgba(58, 50, 30, 0.97) 0%, rgba(22, 25, 36, 0.99) 100%)';
-    btn.innerText = I18n.getLang() === 'en'
-        ? '🏆 Get Master Certificate'
-        : '🏆 Получить сертификат Мастера';
+    styleCertificateButton(btn);
     btn.onclick = () => {
         modal.classList.remove('active');
         showCertificate();
@@ -532,13 +527,11 @@ function closeAlert() {
 }
 
 function openSettings() {
-    const modal = $('settings-modal');
-    if (modal) modal.classList.add('active');
+    openModal('settings-modal');
 }
 
 function closeSettings() {
-    const modal = $('settings-modal');
-    if (modal) modal.classList.remove('active');
+    closeModal('settings-modal');
 }
 
 function resetGameProgress() {

@@ -9,7 +9,7 @@
 
     function getT() {
         if (typeof CHAPTER_DATA === 'undefined' || !CHAPTER_DATA) return null;
-        return CHAPTER_DATA[global.I18n.getLang()] || CHAPTER_DATA.ru || null;
+        return typeof global.getT === 'function' ? global.getT() : null;
     }
 
     function applyScrollCardVisual(scrollItemEl, statusEl, isUnlocked, scrollKey = '') {

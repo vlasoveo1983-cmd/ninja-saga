@@ -3,8 +3,12 @@
    Зависимости: core/*.js, cutscene.js, story.js
    ========================================= */
 
-const { $, showScreen, setBodyBg, setImgSafe, shuffleArray, initChartZoomToggle } = UI;
+const { $, showScreen, setBodyBg, setImgSafe, shuffleArray, initChartZoomToggle, openModal, closeModal, createCertificateButton } = UI;
 const S = Storage;
+
+function getCfg() {
+    return (typeof CHAPTER_CONFIG !== 'undefined') ? CHAPTER_CONFIG : {};
+}
 
 let playerData = {
     gender: localStorage.getItem('playerGender') || 'male',
@@ -41,7 +45,7 @@ function applyLanguage() {
     const t = getT();
     if (!t) return;
 
-    const dec = (typeof decorateSagaText === 'function') ? decorateSagaText : (s => s);
+    const dec = decorateSagaText;
 
     if ($('chapter-title')) $('chapter-title').innerHTML = dec(t.title);
     if ($('chapter-text')) $('chapter-text').innerHTML = dec(t.intro);
@@ -73,7 +77,7 @@ function applyLanguage() {
 }
 
 function startLesson() {
-    const cfg = (typeof CHAPTER_CONFIG !== 'undefined') ? CHAPTER_CONFIG : {};
+    const cfg = getCfg();
     playStory(cfg.cutsceneBeforeLesson, () => {
         showScreen('screen-lesson');
         showLessonSlide(0);
@@ -88,7 +92,7 @@ function showLessonSlide(i) {
     const screen = $('screen-lesson');
     if (screen) screen.scrollTop = 0;
     const l = lessons[lessonIndex];
-    const dec = (typeof decorateSagaText === 'function') ? decorateSagaText : (s => s);
+    const dec = decorateSagaText;
     if ($('lesson-title')) $('lesson-title').innerText = l.title || '';
     if ($('lesson-text')) $('lesson-text').innerHTML = dec(l.text || '');
     setImgSafe($('lesson-img'), l.img || '');
@@ -169,7 +173,7 @@ function checkPractice(n, event) {
 
 function goToTest() {
     const t = getT();
-    const cfg = (typeof CHAPTER_CONFIG !== 'undefined') ? CHAPTER_CONFIG : {};
+    const cfg = getCfg();
     if (!t || !t.questions) return;
     if (cfg.bodyBg) setBodyBg(cfg.bodyBg);
     showScreen('screen-test');
@@ -278,7 +282,7 @@ function openScrollsModal() {
         mapBtn.onclick = () => { window.location.href = 'index.html?openMap=true'; };
     }
 
-    const cfg = (typeof CHAPTER_CONFIG !== 'undefined') ? CHAPTER_CONFIG : {};
+    const cfg = getCfg();
     const isFinalChapter = Number(cfg.chapterNum) === 7 || S.isUnlocked('wisdom');
     const existingCertBtn = document.getElementById('btn-get-certificate');
 
@@ -345,7 +349,7 @@ function renderWinScreen(t, cfg) {
 
 function endTest(isWin) {
     const t = getT() || {};
-    const cfg = (typeof CHAPTER_CONFIG !== 'undefined') ? CHAPTER_CONFIG : {};
+    const cfg = getCfg();
     const isFinal = Number(cfg.chapterNum) === 7 && cfg.scrollKey === 'scroll_wisdom';
 
     if (isWin) {
@@ -385,35 +389,25 @@ function addCertificateButton() {
     if (document.getElementById('btn-get-certificate')) return;
     const container = document.querySelector('#screen-test-end .chapter-text-container');
     if (!container) return;
-    const btn = document.createElement('button');
-    btn.id = 'btn-get-certificate';
-    btn.className = 'btn-start';
-    btn.style.marginTop = '18px';
-    btn.style.borderColor = '#FFD700';
-    btn.style.background = 'linear-gradient(135deg, rgba(58, 50, 30, 0.97) 0%, rgba(22, 25, 36, 0.99) 100%)';
-    btn.innerText = I18n.getLang() === 'en'
-        ? '🏆 Get Master Certificate'
-        : '🏆 Получить сертификат Мастера';
-    btn.onclick = () => {
+    const btn = createCertificateButton(() => {
         if (typeof showCertificate === 'function') showCertificate();
-    };
+    });
+    btn.style.marginTop = '18px';
     container.appendChild(btn);
 }
 
 function restartTest() {
-    const cfg = (typeof CHAPTER_CONFIG !== 'undefined') ? CHAPTER_CONFIG : {};
+    const cfg = getCfg();
     setBodyBg(cfg.bodyBg || 'bg-main');
     goToTest();
 }
 
 // ---------- настройки ----------
 function openSettings() {
-    const modal = document.getElementById('settings-modal');
-    if (modal) modal.classList.add('active');
+    openModal('settings-modal');
 }
 function closeSettings() {
-    const modal = document.getElementById('settings-modal');
-    if (modal) modal.classList.remove('active');
+    closeModal('settings-modal');
 }
 
 // ---------- инициализация ----------
@@ -421,7 +415,7 @@ document.addEventListener('DOMContentLoaded', () => {
     Storage.checkSaveVersion();
     Audio.initAudio();
 
-    const cfg = (typeof CHAPTER_CONFIG !== 'undefined') ? CHAPTER_CONFIG : {};
+    const cfg = getCfg();
     if (cfg.bodyBg) setBodyBg(cfg.bodyBg);
 
     const heroImg = $('hero-img');

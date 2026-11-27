@@ -444,53 +444,7 @@ const STORY = {
 
 /* Цветовая маркировка школ и персонажей в тексте кат-сцен */
 function decorateSagaText(value) {
-    if (!value) return '';
-    var str = String(value);
-    var rules = [
-        [/Мастер\s+Кенджи|Мастер\s+Кендзи|Master\s+Kenji/gi, 'lore-master lore-dragon'],
-        [/Мастер\s+Сайто|Master\s+Saito/gi, 'lore-master lore-snake'],
-        [/Мастер\s+Тору|Master\s+Toru/gi, 'lore-master lore-bull'],
-        [/Мастер\s+Рю|Master\s+Ryu/gi, 'lore-master lore-bear'],
-        [/Мастер\s+Куро|Master\s+Kuro/gi, 'lore-master lore-raven'],
-        [/Мастер\s+Хаку|Master\s+Haku/gi, 'lore-master lore-rhino'],
-        [/Ниндзя клана Тени|Shadow Ninja|Теневой клан|Теневым кланом|Теневого клана|Shadow Clan|Клан Теней/gi, 'lore-clan lore-shadow'],
-        [/Клан Дракона|Клан Драконов|Дракона|Dragon Clan|Дракон/gi, 'lore-clan lore-dragon'],
-        [/Клан Змеи|Клан Змей|Snake Clan|Змея|Змеи|Змей/gi, 'lore-clan lore-snake'],
-        [/Клан Быков|Быки|Быка|Быков|Bull Clan|Бык/gi, 'lore-clan lore-bull'],
-        [/Клан Медведей|Медведей|Bear Clan|Медведь|Медведи|Медвежий клан/gi, 'lore-clan lore-bear'],
-        [/Клан Ворона|Ворона|Raven Clan|Ворон/gi, 'lore-clan lore-raven'],
-        [/Клан Носорога|Носорога|Rhino Clan|Носорог/gi, 'lore-clan lore-rhino'],
-        [/(?<![\p{L}])(?:Рен|Ren)(?![\p{L}])/giu, 'lore-hero lore-ren'],
-        [/(?<![\p{L}])(?:Юки|Yuki)(?![\p{L}])/giu, 'lore-hero lore-yuki'],
-        [/(?:восходящий\s+тренд|нисходящий\s+тренд|боковое\s+движение|флет|uptrend|downtrend|flat|range)/gi, 'lore-term lore-trend'],
-        [/(?:треугольник|треугольник\и|флаг|флаг\и|вымпел|вымпел\ы|голова\s+и\s+плечи|двойное\s+дно|клин|восходящий\s+клин|нисходящий\s+клин|triangle|flag|pennant|head\s+and\s+shoulders|double\s+bottom|wedge)/gi, 'lore-term lore-pattern'],
-        [/(?:ложный\s+пробой|снятие\s+ликвидности|снятием\s+ликвидности|false\s+breakout|sweep|liquidity\s+grab)/gi, 'lore-term lore-trap'],
-        [/(?:стоп-лосс|тейк-профит|размер\s+позиции|управление\s+риском|stop-loss|take-profit|position\s+size|risk\s+management)/gi, 'lore-term lore-risk']
-    ];
-    return str.split(/(<[^>]+>)/g).map(function (part) {
-        if (!part || part.charAt(0) === '<') return part;
-        var matches = [];
-        rules.forEach(function (rule) {
-            rule[0].lastIndex = 0;
-            var m;
-            while ((m = rule[0].exec(part)) !== null) {
-                matches.push({ start: m.index, end: m.index + m[0].length, val: m[0], cls: rule[1] });
-                if (!m[0].length) rule[0].lastIndex++;
-            }
-        });
-        matches.sort(function (a, b) { return a.start - b.start || (b.end - a.end); });
-        if (!matches.length) return part;
-        var res = '';
-        var cursor = 0;
-        matches.forEach(function (m) {
-            if (m.start < cursor) return;
-            if (m.start > cursor) res += part.slice(cursor, m.start);
-            res += '<span class="' + m.cls + '">' + m.val + '</span>';
-            cursor = m.end;
-        });
-        if (cursor < part.length) res += part.slice(cursor);
-        return res;
-    }).join('');
+    return SagaHighlight.applyToText(value);
 }
 
 // Обёртки для запуска кат-сцен

@@ -8,6 +8,9 @@ let isCutsceneTransitioning = false;
 const preloadedCutsceneUrls = new Set();
 
 function getCutsceneLang() {
+    if (typeof I18n !== 'undefined' && typeof I18n.getLang === 'function') {
+        return I18n.getLang();
+    }
     if (typeof currentLang !== 'undefined' && (currentLang === 'ru' || currentLang === 'en')) {
         return currentLang;
     }
