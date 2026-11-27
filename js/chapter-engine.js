@@ -260,7 +260,8 @@ function checkAnswer(answerId, event) {
             setTimeout(() => {
                 currentRoundIndex++;
                 const total = (getT()?.questions)?.length || 0;
-                if (lives <= 0 || currentRoundIndex >= total) endTest(false);
+                if (lives <= 0) endTest(false);
+                else if (currentRoundIndex >= total) endTest(true);
                 else {
                     updateTestHeader();
                     if (resultDiv) { resultDiv.classList.add('hidden'); resultDiv.classList.remove('correct', 'incorrect'); }
