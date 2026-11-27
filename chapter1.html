@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Глава 1 «Клан Дракона» в интерактивной саге «Ниндзя японских свечей»: учимся видеть тренд, импульс и направление движения рынка."
+        data-ru="Глава 1 «Клан Дракона» в интерактивной саге «Ниндзя японских свечей»: учимся видеть тренд, импульс и направление движения рынка."
+        data-en="Chapter 1: Dragon Clan in Ninja of Japanese Candlesticks — learning to read trend, momentum, and market direction.">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312151f'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23ffd700' stroke-width='3'/%3E%3Cpath d='M22 38 L32 22 L42 38 Z' fill='%234fc3f7'/%3E%3C/svg%3E">
+    <title data-ru="Глава 1: Клан Дракона — искусство видеть рынок"
+        data-en="Chapter 1: Dragon Clan — The Art of Reading the Market">Глава 1: Клан Дракона — искусство видеть рынок
+    </title>
+    <link rel="stylesheet" href="css/style.css?v=13">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Philosopher:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/saga-typography-highlights.css?v=13">
+</head>
+
+<body class="bg-main">
+
+    <header>
+        <div class="header-controls">
+            <button id="music-toggle" class="music-btn" title="Вкл/Выкл музыку" type="button">🔊</button>
+        </div>
+    </header>
+
+    <main id="screen-chapter" class="screen active">
+        <div class="chapter-wrapper">
+            <img id="hero-img" src="" alt="Hero">
+            <div class="chapter-text-container">
+
+                <h1 id="chapter-title">Глава 1: Клан Дракона</h1>
+
+                <p id="chapter-text"></p>
+
+                <button class="btn-start" id="btn-start-lesson" onclick="startLesson()" type="button">Начать
+                    обучение</button>
+
+                <button class="btn-start btn-dialog" id="btn-replay-dialog" onclick="replayDialog()" type="button">💬
+                    Диалог</button>
+
+            </div>
+        </div>
+    </main>
+
+    <main id="screen-lesson" class="screen">
+        <div class="lesson-container">
+            <h1 id="lesson-title" class="main-title">Урок</h1>
+            <p id="lesson-progress" class="subtitle"></p>
+            <img id="lesson-img" src="" alt="Lesson" class="lesson-img">
+            <div id="lesson-text" class="lesson-text"></div>
+            <div class="lesson-nav">
+                <button class="btn-start" id="btn-lesson-prev" onclick="lessonPrev()" type="button">Назад</button>
+                <button class="btn-start" id="btn-lesson-next" onclick="lessonNext()" type="button">Далее</button>
+                <button class="btn-start hidden" id="btn-go-practice" onclick="goToPractice()" type="button">К
+                    практике</button>
+            </div>
+        </div>
+    </main>
+
+    <main id="screen-practice" class="screen">
+        <div class="lesson-container">
+            <h1 id="practice-title" class="main-title">Практика</h1>
+            <p id="practice-question" class="subtitle"></p>
+            <img id="practice-img" src="" alt="Practice" class="test-chart">
+            <div class="test-buttons">
+                <button class="btn-test" id="btn-practice-1" onclick="checkPractice(1, event)" type="button">Вариант
+                    1</button>
+                <button class="btn-test" id="btn-practice-2" onclick="checkPractice(2, event)" type="button">Вариант
+                    2</button>
+                <button class="btn-test" id="btn-practice-3" onclick="checkPractice(3, event)" type="button">Вариант
+                    3</button>
+            </div>
+            <div id="practice-result" class="hidden">
+                <h2 id="practice-result-title"></h2>
+                <p id="practice-result-text"></p>
+            </div>
+            <button class="btn-start hidden" id="btn-go-test" onclick="goToTest()" style="margin-top: 30px;"
+                type="button">Испытание</button>
+        </div>
+    </main>
+
+    <main id="screen-test" class="screen">
+        <div class="lesson-container">
+            <div class="test-header">
+                <span id="test-round">Раунд: 1</span>
+                <span id="test-lives">Жизни: ❤️ ❤️ ❤️</span>
+            </div>
+            <h1 id="test-title" class="main-title">Испытание</h1>
+            <p id="test-desc" class="subtitle"></p>
+            <img id="test-img" src="" alt="Chart" class="test-chart">
+            <p id="test-question" class="subtitle"></p>
+            <div class="test-buttons">
+                <button class="btn-test" id="btn-option-1" onclick="checkAnswer(1, event)" type="button">Вариант
+                    1</button>
+                <button class="btn-test" id="btn-option-2" onclick="checkAnswer(2, event)" type="button">Вариант
+                    2</button>
+                <button class="btn-test" id="btn-option-3" onclick="checkAnswer(3, event)" type="button">Вариант
+                    3</button>
+            </div>
+            <div id="test-result" class="hidden">
+                <h2 id="result-title"></h2>
+                <p id="result-text"></p>
+            </div>
+        </div>
+    </main>
+
+    <main id="screen-test-end" class="screen">
+        <div class="chapter-text-container">
+            <h1 id="end-title" class="main-title"></h1>
+            <p id="end-text"></p>
+            <button class="btn-start" id="btn-end-action" type="button"></button>
+        </div>
+    </main>
+
+    <div id="scroll-modal" class="scroll-modal">
+        <div class="scroll-content">
+            <h2 class="main-title" id="scroll-modal-title" style="font-size: 2rem;">Свитки Знаний</h2>
+            <p class="subtitle" id="scroll-modal-desc" style="font-size: 1rem; margin-bottom: 20px;">Собери все знания
+                кланов, чтобы победить Тень.</p>
+            <div class="scroll-grid">
+                <div class="scroll-item" id="scroll-1" onclick="openScrollInfo('dragon')">
+                    <img src="img/scroll-dragon.jpg" alt="Свиток Дракона" class="scroll-img">
+                    <h3 id="scroll-title-1">Свиток Дракона</h3>
+                    <p class="scroll-status" id="scroll-status-1">Не найден</p>
+                </div>
+                <div class="scroll-item" id="scroll-2" onclick="openScrollInfo('snakes')">
+                    <img src="img/scroll-snakes.jpg" alt="Свиток Змеи" class="scroll-img">
+                    <h3 id="scroll-title-2">Свиток Змеи</h3>
+                    <p class="scroll-status" id="scroll-status-2">Не найден</p>
+                </div>
+                <div class="scroll-item" id="scroll-3" onclick="openScrollInfo('bulls')">
+                    <img src="img/scroll-bulls.jpg" alt="Свиток Быков" class="scroll-img">
+                    <h3 id="scroll-title-3">Свиток Быков</h3>
+                    <p class="scroll-status" id="scroll-status-3">Не найден</p>
+                </div>
+                <div class="scroll-item" id="scroll-4" onclick="openScrollInfo('bears')">
+                    <img src="img/scroll-bears.jpg" alt="Свиток Медведей" class="scroll-img">
+                    <h3 id="scroll-title-4">Свиток Медведей</h3>
+                    <p class="scroll-status" id="scroll-status-4">Не найден</p>
+                </div>
+                <div class="scroll-item" id="scroll-5" onclick="openScrollInfo('raven')">
+                    <img src="img/scroll-raven.jpg" alt="Свиток Ворона" class="scroll-img">
+                    <h3 id="scroll-title-5">Свиток Ворона</h3>
+                    <p class="scroll-status" id="scroll-status-5">Не найден</p>
+                </div>
+                <div class="scroll-item" id="scroll-6" onclick="openScrollInfo('rhino')">
+                    <img src="img/scroll-rhino.jpg" alt="Свиток Носорога" class="scroll-img">
+                    <h3 id="scroll-title-6">Свиток Носорога</h3>
+                    <p class="scroll-status" id="scroll-status-6">Не найден</p>
+                </div>
+                <div class="scroll-item" id="scroll-7" onclick="openScrollInfo('wisdom')">
+                    <img src="img/scroll-wisdom.jpg" alt="Свиток Мудрости" class="scroll-img">
+                    <h3 id="scroll-title-7">Свиток Мудрости</h3>
+                    <p class="scroll-status" id="scroll-status-7">Не найден</p>
+                </div>
+            </div>
+            <div style="margin-top: 20px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <button class="btn-start" id="btn-scrolls-map" style="background: #444;"
+                    onclick="window.location.href='index.html?openMap=true'" type="button">Карта Мира</button>
+                <button class="btn-start" id="btn-scrolls-close" style="background: #444;"
+                    onclick="window.location.href='index.html#screen-selection'" type="button">Закрыть</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="scroll-info-modal" class="scroll-modal">
+        <div class="scroll-content" style="max-width: 500px; text-align: center;">
+            <div id="info-icon" style="font-size: 4rem; margin-bottom: 15px;">📜</div>
+            <h2 id="info-title" class="main-title" style="font-size: 2rem; margin-bottom: 15px;"></h2>
+            <p id="info-text" style="font-size: 1.1rem; color: #ccc; margin-bottom: 25px; line-height: 1.5;"></p>
+            <button class="btn-start" id="btn-scroll-info-back" onclick="closeScrollInfo()" type="button">Назад</button>
+        </div>
+    </div>
+    <div id="settings-modal" class="scroll-modal" style="z-index: 3000;">
+        <div class="scroll-content" style="max-width: 400px;">
+            <h2 class="main-title" style="font-size: 1.8rem; margin-bottom: 20px;">Настройки</h2>
+
+            <div style="margin-bottom: 25px; text-align: left; width: 100%;">
+                <label for="volume-slider" style="display: block; margin-bottom: 10px; color: #ccc;">Громкость
+                    музыки</label>
+                <input type="range" id="volume-slider" min="0" max="1" step="0.05" value="0.4"
+                    style="width: 100%; cursor: pointer; accent-color: #FFD700;">
+            </div>
+
+            <div style="display: flex; gap: 15px; justify-content: center; margin-top: 30px;">
+                <button class="btn-start" onclick="closeSettings()" type="button">Закрыть</button>
+            </div>
+        </div>
+    </div>
+    <div id="cutscene-modal" class="cutscene-modal">
+        <div class="cutscene-content">
+            <div class="cutscene-visuals">
+                <div id="cutscene-slot-left" class="cutscene-slot cutscene-slot-left">
+                    <img id="cutscene-portrait-left" class="cutscene-card-img" src="" alt="Left Character">
+                </div>
+                <div class="cutscene-stage">
+                    <img id="cutscene-img" class="cutscene-img" src="" alt="Cutscene">
+                </div>
+                <div id="cutscene-slot-right" class="cutscene-slot cutscene-slot-right">
+                    <img id="cutscene-portrait" class="cutscene-card-img" src="" alt="Right Character">
+                </div>
+            </div>
+            <div class="cutscene-text-box">
+                <div id="cutscene-speaker" class="cutscene-speaker"></div>
+                <p id="cutscene-text"></p>
+            </div>
+            <div class="cutscene-footer">
+                <span class="cutscene-counter" id="cutscene-counter"></span>
+                <div style="display: flex; gap: 15px;">
+                    <button class="btn-start" id="cutscene-skip-btn" onclick="skipCutscene()"
+                        style="border-color: #666; color: #aaa;" type="button">Пропустить</button>
+                    <button class="btn-start" id="cutscene-next-btn" onclick="nextCutsceneSlide()"
+                        type="button">Далее</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <audio id="bg-music" src="audio/music-menu.mp3"></audio>
+    <script src="js/core/storage.js"></script>
+    <script src="js/core/audio.js"></script>
+    <script src="js/core/i18n.js"></script>
+    <script src="js/core/ui.js"></script>
+    <script src="js/core/scrolls.js"></script>
+    <script src="js/core/saga-highlight.js"></script>
+    <script src="js/story.js"></script>
+    <script src="js/chapter1.js"></script>
+    <script src="js/cutscene.js"></script>
+    <script src="js/chapter-engine.js"></script>
+</body>
+
+</html>
