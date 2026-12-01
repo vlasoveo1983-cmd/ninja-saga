@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+            <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" />
+      <stop offset="55%" stop-color="#0d151b" />
+      <stop offset="100%" stop-color="#160e24" />
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="#2e0f17" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#fda4af" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#be123c" stop-opacity="0.38" />
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" stroke="url(#frameGrad)" />
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#c084fc" stroke-width="1.5" />
+  </g>
+  
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowRad)" stroke="url(#frameGrad)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#c084fc" stroke-opacity="0.40" stroke-width="1.5" />
+
+    <rect x="52" y="42" width="235" height="32" rx="16" fill="#c084fc" fill-opacity="0.14" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="169.5" y="63" text-anchor="middle" fill="#fda4af" font-family="Arial, sans-serif" font-size="13" font-weight="700">CHAPTER 4 • TEST 4</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Arial, sans-serif" font-size="25" font-weight="700">Lower Rebounds and Peak Breakout</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Two bounces from a lower zone and a break of the peak between them</text>
+
+    
+    <rect x="54" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="196" fill="#fda4af" font-size="14" font-weight="700" font-family="Arial, sans-serif">TWO LOWS AT THE BOTTOM</text>
+
+    <line x1="80" y1="295" x2="558" y2="295" stroke="#fbbf24" stroke-dasharray="5,4" stroke-width="1.3" stroke-opacity="0.75" />
+    <text x="554" y="284" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="700" font-family="Arial, sans-serif">Peak between lows</text>
+
+    <line x1="80" y1="450" x2="558" y2="450" stroke="#34d399" stroke-dasharray="6,5" stroke-width="1.4" stroke-opacity="0.75" />
+    <text x="554" y="467" text-anchor="end" fill="#fda4af" font-size="11" font-weight="700" font-family="Arial, sans-serif">Lower support zone</text>
+
+    <g><line x1="95" y1="245" x2="95" y2="315" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="89" y="252" width="12" height="53" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="135" y1="300" x2="135" y2="375" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="129" y="305" width="12" height="60" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="175" y1="360" x2="175" y2="458" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="169" y="365" width="12" height="80" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="215" y1="452" x2="215" y2="460" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="209" y="395" width="12" height="50" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="255" y1="402" x2="255" y2="410" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="249" y="340" width="12" height="55" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="295" y1="288" x2="295" y2="350" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="289" y="295" width="12" height="45" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="335" y1="292" x2="335" y2="355" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="329" y="295" width="12" height="50" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="375" y1="340" x2="375" y2="415" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="369" y="345" width="12" height="60" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="415" y1="400" x2="415" y2="458" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="409" y="405" width="12" height="40" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="455" y1="452" x2="455" y2="460" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="449" y="405" width="12" height="40" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="495" y1="412" x2="495" y2="420" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="489" y="368" width="12" height="37" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <text x="80" y="582" fill="#cbd5e1" font-size="13" font-family="Arial, sans-serif">Demand holds the lower level after the drop</text>
+
+    
+    <rect x="616" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="642" y="196" fill="#fda4af" font-size="14" font-weight="700" font-family="Arial, sans-serif">BREAK OF INTERMEDIATE PEAK</text>
+
+    <line x1="642" y1="295" x2="1120" y2="295" stroke="#fbbf24" stroke-dasharray="6,5" stroke-width="1.4" stroke-opacity="0.85" />
+    <text x="1116" y="284" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="700" font-family="Arial, sans-serif">Breakout above peak between lows</text>
+
+    <g><line x1="655" y1="355" x2="655" y2="420" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="649" y="360" width="12" height="50" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="695" y1="405" x2="695" y2="458" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="689" y="410" width="12" height="35" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="735" y1="452" x2="735" y2="460" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="729" y="395" width="12" height="50" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="775" y1="402" x2="775" y2="410" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="769" y="345" width="12" height="50" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="815" y1="352" x2="815" y2="360" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="809" y="295" width="12" height="50" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="855" y1="302" x2="855" y2="332" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="849" y="295" width="12" height="27" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="895" y1="328" x2="895" y2="335" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="889" y="265" width="12" height="57" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="935" y1="272" x2="935" y2="280" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="929" y="232" width="12" height="33" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="975" y1="238" x2="975" y2="246" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="969" y="212" width="12" height="20" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="1015" y1="218" x2="1015" y2="238" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="1009" y="212" width="12" height="16" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <circle cx="895" cy="295" r="5" fill="#34d399" />
+    <text x="642" y="582" fill="#cbd5e1" font-size="13" font-family="Arial, sans-serif">Question: what does this indicate?</text>
+  </g>
+</svg>

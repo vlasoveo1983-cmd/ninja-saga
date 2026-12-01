@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" />
+      <stop offset="55%" stop-color="#0d151b" />
+      <stop offset="100%" stop-color="#1e0e14" />
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="#1e242d" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#cbd5e1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#475569" stop-opacity="0.38" />
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" />
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#94a3b8" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#fb7185" stroke-width="1.5" />
+  </g>
+  <g clip-path="url(#cardClip)">
+    <rect x="52" y="42" width="235" height="32" rx="16" fill="#fb7185" fill-opacity="0.14" stroke="#fb7185" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="169.5" y="63" text-anchor="middle" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">ГЛАВА 5 • ДОП. МАТЕРИАЛ 2</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">Подтверждение перед входом</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="14">Ожидание отказа от продолжения и точки отмены вместо входа по касанию</text>
+
+    <rect x="54" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#94a3b8" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="198" fill="#cbd5e1" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">ТОЛЬКО КАСАНИЕ (БЕЗ ПОДТВЕРЖДЕНИЯ)</text>
+    <line x1="80" y1="320" x2="558" y2="320" stroke="#fbbf24" stroke-dasharray="6,5" stroke-width="1.5" />
+    <text x="554" y="310" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Уровень / Граница</text>
+    <g>
+      <line x1="125" y1="425" x2="125" y2="475" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="116.5" y="433" width="17" height="34" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="195" y1="388" x2="195" y2="438" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="186.5" y="396" width="17" height="34" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="265" y1="348" x2="265" y2="398" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="256.5" y="356" width="17" height="34" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="335" y1="278" x2="335" y2="335" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" />
+      <rect x="326.5" y="295" width="17" height="28" rx="2" fill="#10b981" fill-opacity="0.90" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="405" y1="312" x2="405" y2="352" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="396.5" y="318" width="17" height="22" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="475" y1="316" x2="475" y2="356" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="466.5" y="322" width="17" height="22" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="535" y1="318" x2="535" y2="358" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="526.5" y="324" width="17" height="22" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <text x="80" y="586" fill="#94a3b8" font-size="11" font-family="Inter, Arial, sans-serif">Касание без сильной встречной свечи и возврата</text>
+
+    <rect x="616" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#94a3b8" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="642" y="198" fill="#cbd5e1" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">ОТКАЗ ОТ ПРОДОЛЖЕНИЯ И ТОЧКА ОТМЕНЫ</text>
+    <line x1="642" y1="252" x2="1120" y2="252" stroke="#fb7185" stroke-dasharray="4,4" stroke-width="1.3" stroke-opacity="0.75" />
+    <text x="1116" y="243" text-anchor="end" fill="#fb7185" font-size="10.5" font-weight="600" font-family="Inter, Arial, sans-serif">Точка отмены</text>
+    <line x1="642" y1="320" x2="1120" y2="320" stroke="#fbbf24" stroke-dasharray="6,5" stroke-width="1.5" />
+    <text x="1116" y="310" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Уровень / Граница</text>
+    <g>
+      <line x1="685" y1="268" x2="685" y2="326" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="676.5" y="286" width="17" height="32" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="755" y1="295" x2="755" y2="412" stroke="#fb7185" stroke-width="2.2" stroke-linecap="round" />
+      <rect x="746.5" y="326" width="17" height="64" rx="2" fill="#f43f5e" fill-opacity="0.92" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="825" y1="378" x2="825" y2="432" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="816.5" y="386" width="17" height="36" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="895" y1="326" x2="895" y2="386" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="886.5" y="334" width="17" height="36" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="965" y1="358" x2="965" y2="422" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="956.5" y="366" width="17" height="44" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="1035" y1="408" x2="1035" y2="468" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="1026.5" y="416" width="17" height="42" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="1095" y1="448" x2="1095" y2="508" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="1086.5" y="456" width="17" height="42" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <text x="642" y="586" fill="#94a3b8" font-size="11" font-family="Inter, Arial, sans-serif">Возврат за уровень + встречная свеча + точка отмены</text>
+  </g>
+</svg>

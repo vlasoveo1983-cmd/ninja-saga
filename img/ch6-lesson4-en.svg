@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" />
+      <stop offset="55%" stop-color="#0d151b" />
+      <stop offset="100%" stop-color="#0b1c1a" />
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.26" />
+      <stop offset="65%" stop-color="#112233" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0369a1" stop-opacity="0.38" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" />
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#2dd4bf" stroke-width="1.5" />
+  </g>
+  <g clip-path="url(#cardClip)">
+    <rect x="52" y="42" width="265" height="32" rx="16" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="184.5" y="63" text-anchor="middle" fill="#7dd3fc" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">CHAPTER 6 • LESSON 4</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">Common Risk Management Mistakes</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="14">Price chart &amp; capital curve breakdown: late stop, size escalation &amp; tilt</text>
+
+    
+    <rect x="54" y="162" width="350" height="295" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2" />
+    <text x="78" y="194" fill="#7dd3fc" font-size="11.5" font-weight="700" font-family="Inter, Arial, sans-serif">1. LATE STOP</text>
+    <text x="78" y="212" fill="#94a3b8" font-size="10" font-family="Inter, Arial, sans-serif">Chart: exit missed</text>
+
+    <line x1="78" y1="234" x2="380" y2="234" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="4,4" />
+    <text x="378" y="229" text-anchor="end" fill="#7dd3fc" font-size="9.5" font-weight="700" font-family="Inter, Arial, sans-serif">Entry</text>
+
+    <line x1="78" y1="260" x2="380" y2="260" stroke="#fbbf24" stroke-width="1.4" stroke-dasharray="5,4" />
+    <text x="378" y="255" text-anchor="end" fill="#fbbf24" font-size="9.5" font-weight="700" font-family="Inter, Arial, sans-serif">Stop</text>
+
+    <rect x="78" y="260" width="302" height="52" fill="#ef4444" fill-opacity="0.18" />
+    <polyline points="86,272 145,234 205,260 268,288 332,306 374,312" fill="none" stroke="#fbbf24" stroke-width="2.3" stroke-linejoin="round" />
+    <circle cx="145" cy="234" r="4.5" fill="#38bdf8" stroke="#f8fafc" stroke-width="1.5" />
+    <circle cx="205" cy="260" r="5" fill="#f43f5e" stroke="#f8fafc" stroke-width="1.5" />
+
+    <line x1="78" y1="330" x2="380" y2="330" stroke="#94a3b8" stroke-opacity="0.25" stroke-width="1" />
+    <text x="78" y="346" fill="#fda4af" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">Capital: −1R → −3R</text>
+    <polyline points="86,356 145,356 205,360 268,376 332,392 374,402" fill="none" stroke="#f43f5e" stroke-width="2.2" stroke-linejoin="round" />
+    <text x="78" y="432" fill="#cbd5e1" font-size="11.5" font-family="Inter, Arial, sans-serif">Waiting for reversal vs stop → loss expands</text>
+
+    
+    <rect x="425" y="162" width="350" height="295" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2" />
+    <text x="449" y="194" fill="#fbbf24" font-size="11.5" font-weight="700" font-family="Inter, Arial, sans-serif">2. ESCALATING RISK</text>
+    <text x="449" y="212" fill="#94a3b8" font-size="10" font-family="Inter, Arial, sans-serif">Risk per trade: 1R → 2R → 4R</text>
+
+    <line x1="452" y1="316" x2="748" y2="316" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.1" />
+    <rect x="462" y="298" width="54" height="18" rx="4" fill="#991b1b" stroke="#f87171" stroke-width="1.1" />
+    <text x="489" y="311" text-anchor="middle" fill="#f8fafc" font-size="9.5" font-weight="700" font-family="Inter, Arial, sans-serif">1R</text>
+
+    <line x1="524" y1="307" x2="546" y2="307" stroke="#fbbf24" stroke-width="1.8" />
+    <polygon points="546,303 554,307 546,311" fill="#fbbf24" />
+
+    <rect x="562" y="280" width="60" height="36" rx="4" fill="#ea580c" stroke="#fbbf24" stroke-width="1.1" />
+    <text x="592" y="302" text-anchor="middle" fill="#f8fafc" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">2R</text>
+
+    <line x1="630" y1="298" x2="652" y2="298" stroke="#fb7185" stroke-width="1.8" />
+    <polygon points="652,294 660,298 652,302" fill="#fb7185" />
+
+    <rect x="668" y="242" width="68" height="74" rx="4" fill="#dc2626" stroke="#fda4af" stroke-width="1.2" />
+    <text x="702" y="283" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700" font-family="Inter, Arial, sans-serif">4R</text>
+
+    <line x1="449" y1="330" x2="751" y2="330" stroke="#94a3b8" stroke-opacity="0.25" stroke-width="1" />
+    <text x="449" y="346" fill="#fda4af" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">Capital: sharp drop</text>
+    <polyline points="462,356 516,364 562,364 622,378 668,378 736,404" fill="none" stroke="#f43f5e" stroke-width="2.2" stroke-linejoin="round" />
+    <text x="449" y="432" fill="#cbd5e1" font-size="11.5" font-family="Inter, Arial, sans-serif">Raising size after loss → heavy account hit</text>
+
+    
+    <rect x="796" y="162" width="350" height="295" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2" />
+    <text x="820" y="194" fill="#ffd54f" font-size="11.5" font-weight="700" font-family="Inter, Arial, sans-serif">3. TILT / STREAK</text>
+    <text x="820" y="212" fill="#94a3b8" font-size="10" font-family="Inter, Arial, sans-serif">Chart: rapid unvetted trades</text>
+
+    <polyline points="822,306 850,248 878,304 906,242 934,310 962,248 990,306 1018,268 1046,308 1076,276 1116,304" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-linejoin="round" />
+    <circle cx="850" cy="248" r="4" fill="#f43f5e" />
+    <circle cx="878" cy="304" r="4" fill="#f43f5e" />
+    <circle cx="906" cy="242" r="4" fill="#f43f5e" />
+    <circle cx="934" cy="310" r="4" fill="#f43f5e" />
+    <circle cx="962" cy="248" r="4" fill="#f43f5e" />
+    <circle cx="990" cy="306" r="4" fill="#f43f5e" />
+
+    <line x1="820" y1="330" x2="1122" y2="330" stroke="#94a3b8" stroke-opacity="0.25" stroke-width="1" />
+    <text x="820" y="346" fill="#fda4af" font-size="10" font-weight="700" font-family="Inter, Arial, sans-serif">Capital: step-down loss</text>
+    <polyline points="822,356 878,364 934,374 990,384 1046,394 1116,404" fill="none" stroke="#f43f5e" stroke-width="2.2" stroke-linejoin="round" />
+    <text x="820" y="432" fill="#cbd5e1" font-size="11.5" font-family="Inter, Arial, sans-serif">Impulsive entries → stops &amp; fees pile up</text>
+
+    
+    <rect x="54" y="478" width="1092" height="129" rx="16" fill="#0c151b" fill-opacity="0.82" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1.3" />
+    <path d="M 118 504 L 154 516 L 154 538 C 154 556, 136 566, 118 573 C 100 566, 82 556, 82 538 L 82 516 Z" fill="none" stroke="#38bdf8" stroke-width="2.5" />
+    <polyline points="104,536 114,546 134,526" fill="none" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="182" y="548" fill="#ffd54f" font-size="15" font-weight="700" font-family="Inter, Arial, sans-serif">Capital protection: stop exit → fixed risk per trade → pause after mistake streak</text>
+  </g>
+</svg>

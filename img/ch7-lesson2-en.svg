@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="55%" stop-color="#0d151b"/>
+      <stop offset="100%" stop-color="#1f1209"/>
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#221538" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRad" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#221538" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#5b21b6" stop-opacity="0.38"/>
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" stroke="url(#frameGrad)"/>
+    </clipPath>
+    <clipPath id="clip">
+      <rect x="16" y="16" width="1168" height="643" rx="20"/>
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)"/>
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="2.5"/>
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#f97316" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowRad)" stroke="url(#frameGrad)"/>
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="2.5"/>
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#f97316" stroke-opacity="0.40" stroke-width="1.5"/>
+
+    <rect x="52" y="42" width="275" height="32" rx="16" fill="#f97316" fill-opacity="0.14" stroke="#f97316" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="189.5" y="63" text-anchor="middle" fill="#c4b5fd" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">CHAPTER 7 • LESSON 2</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">Trend Continuation: Fib 0.5–0.618, Volume &amp;R:R 1:3</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="14">Pullback into 0.5–0.618 on lower volume, impulse up &amp;stop past pullback</text>
+
+    <rect x="54" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#c4b5fd" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="80" y="194" fill="#ddd6fe" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">1. 0.5–0.618 PULLBACK &amp;VOLUME</text>
+    <line x1="80" y1="230" x2="558" y2="230" stroke="#94a3b8" stroke-dasharray="4,4" stroke-width="1.1"/>
+    <text x="554" y="222" text-anchor="end" fill="#cbd5e1" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Fib 0.0 (Impulse High)</text>
+    <rect x="80" y="330" width="478" height="58" rx="6" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-width="1.3" stroke-dasharray="6,4"/>
+    <text x="554" y="346" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Fib 0.50 – 0.618 Zone</text>
+    <g>
+      <line x1="110" y1="430" x2="110" y2="452" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+      <rect x="103.0" y="405.0" width="14" height="35.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5"/>
+    </g>
+    <g>
+      <line x1="165" y1="365" x2="165" y2="395" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+      <rect x="158.0" y="335.0" width="14" height="65.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5"/>
+    </g>
+    <g>
+      <line x1="220" y1="290" x2="220" y2="325" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+      <rect x="213.0" y="255.0" width="14" height="75.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5"/>
+    </g>
+    <g>
+      <line x1="275" y1="225" x2="275" y2="265" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/>
+      <rect x="268.0" y="232.0" width="14" height="42.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5"/>
+    </g>
+    <g>
+      <line x1="330" y1="262" x2="330" y2="305" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/>
+      <rect x="323.0" y="272.0" width="14" height="44.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5"/>
+    </g>
+    <g>
+      <line x1="385" y1="302" x2="385" y2="350" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/>
+      <rect x="378.0" y="315.0" width="14" height="36.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5"/>
+    </g>
+    <g>
+      <line x1="440" y1="338" x2="440" y2="375" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/>
+      <rect x="433.0" y="345.0" width="14" height="28.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5"/>
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="495" y1="320" x2="495" y2="372" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+      <rect x="488.0" y="332.0" width="14" height="34.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5"/>
+    </g>
+    <rect x="104.0" y="533.0" width="12" height="25" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1"/>
+    <rect x="159.0" y="527.0" width="12" height="31" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1"/>
+    <rect x="214.0" y="523.0" width="12" height="35" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1"/>
+    <rect x="269.0" y="538.0" width="12" height="20" rx="2" fill="#f43f5e" fill-opacity="0.52" stroke="#fb7185" stroke-width="1.1"/>
+    <rect x="324.0" y="543.0" width="12" height="15" rx="2" fill="#f43f5e" fill-opacity="0.52" stroke="#fb7185" stroke-width="1.1"/>
+    <rect x="379.0" y="547.0" width="12" height="11" rx="2" fill="#f43f5e" fill-opacity="0.52" stroke="#fb7185" stroke-width="1.1"/>
+    <rect x="434.0" y="549.0" width="12" height="9" rx="2" fill="#f43f5e" fill-opacity="0.52" stroke="#fb7185" stroke-width="1.1"/>
+    <rect x="489.0" y="525.0" width="12" height="33" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1"/>
+    <text x="80" y="592" fill="#cbd5e1" font-size="13" font-family="Inter, Arial, sans-serif">Lower volume on pullback → surge on new impulse</text>
+
+    <rect x="616" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#c4b5fd" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="642" y="194" fill="#ddd6fe" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">2. STOP PROTECTION &amp;R:R 1:3 TARGET</text>
+    <rect x="642" y="212" width="478" height="90" rx="8" fill="#10b981" fill-opacity="0.13" stroke="#34d399" stroke-width="1.3" stroke-dasharray="5,4"/>
+    <text x="1114" y="229" text-anchor="end" fill="#34d399" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">TP Target (R:R 1:3)</text>
+    <line x1="642" y1="382" x2="1120" y2="382" stroke="#c4b5fd" stroke-width="1.4" stroke-dasharray="5,4"/>
+    <text x="1114" y="373" text-anchor="end" fill="#c4b5fd" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Entry at 0.618 Bounce</text>
+    <rect x="642" y="382" width="478" height="34" rx="8" fill="#f43f5e" fill-opacity="0.14" stroke="#fb7185" stroke-width="1.3" stroke-dasharray="5,4"/>
+    <text x="1114" y="429" text-anchor="end" fill="#fb7185" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">SL Below Pullback / Invalidation</text>
+    <g>
+      <line x1="690" y1="345" x2="690" y2="385" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/>
+      <rect x="683.0" y="355.0" width="14" height="28.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5"/>
+    </g>
+    <g>
+      <line x1="760" y1="375" x2="760" y2="412" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/>
+      <rect x="753.0" y="382.0" width="14" height="22.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5"/>
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="830" y1="365" x2="830" y2="398" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+      <rect x="823.0" y="372.0" width="14" height="28.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5"/>
+    </g>
+    <g>
+      <line x1="900" y1="315" x2="900" y2="365" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+      <rect x="893.0" y="325.0" width="14" height="45.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5"/>
+    </g>
+    <g>
+      <line x1="970" y1="260" x2="970" y2="318" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+      <rect x="963.0" y="272.0" width="14" height="50.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5"/>
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="1040" y1="215" x2="1040" y2="265" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+      <rect x="1033.0" y="225.0" width="14" height="45.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5"/>
+    </g>
+    <rect x="684.0" y="541.0" width="12" height="17" rx="2" fill="#f43f5e" fill-opacity="0.52" stroke="#fb7185" stroke-width="1.1"/>
+    <rect x="754.0" y="547.0" width="12" height="11" rx="2" fill="#f43f5e" fill-opacity="0.52" stroke="#fb7185" stroke-width="1.1"/>
+    <rect x="824.0" y="525.0" width="12" height="33" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1"/>
+    <rect x="894.0" y="523.0" width="12" height="35" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1"/>
+    <rect x="964.0" y="522.0" width="12" height="36" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1"/>
+    <rect x="1034.0" y="524.0" width="12" height="34" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1"/>
+    <text x="642" y="592" fill="#cbd5e1" font-size="13" font-family="Inter, Arial, sans-serif">Stop past pullback (1R) &amp;target with 3R potential</text>
+  </g>
+</svg>

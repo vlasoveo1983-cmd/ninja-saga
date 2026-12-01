@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Интерактивная сага «Ниндзя японских свечей»: изучение японских свечей, тренда, уровней, ложных пробоев и управления рисками через историю шести кланов."
+        data-ru="Интерактивная сага «Ниндзя японских свечей»: изучение японских свечей, тренда, уровней, ложных пробоев и управления рисками через историю шести кланов."
+        data-en="Interactive saga Ninja of Japanese Candlesticks: learning candlesticks, trends, levels, false breakouts, and risk management through six clans.">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312151f'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23ffd700' stroke-width='3'/%3E%3Cpath d='M22 38 L32 22 L42 38 Z' fill='%234fc3f7'/%3E%3C/svg%3E">
+    <title data-ru="Ниндзя японских свечей: Сага" data-en="Ninja of Japanese Candlesticks: The Saga">Ниндзя японских
+        свечей: Сага</title>
+    <link rel="stylesheet" href="css/style.css?v=13">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Philosopher:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/saga-typography-highlights.css?v=13">
+</head>
+
+<body class="bg-main">
+
+    <header>
+        <div class="header-controls">
+            <button id="music-toggle" class="music-btn" title="Вкл/Выкл музыку" type="button">🔊</button>
+            <div class="lang-switch" id="lang-switch-container">
+                <button id="btn-ru" class="active" type="button">RU</button>
+                <button id="btn-en" type="button">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="screen-start" class="screen active">
+        <div class="prologue-container" style="text-align: center; border-color: #555; max-width: 700px;">
+            <h1 class="main-title" id="main-logo-title" style="font-size: 3rem; margin-bottom: 20px;">Ниндзя<br>японских
+                свечей</h1>
+            <h2 class="subtitle" id="start-title" style="font-size: 1.3rem; margin-bottom: 20px; color: #fff;">
+                Интерактивная сага о битве кланов</h2>
+            <p id="start-desc"
+                style="color: #ccc; margin-bottom: 30px; font-size: 1rem; line-height: 1.6; padding: 0 20px;">Добро
+                пожаловать в «Ниндзя японских свечей». Это интерактивное учебное приключение с цельной историей, героями
+                и испытаниями, где законы японских свечей и технического анализа оживают в виде древних техник шести
+                кланов.</p>
+            <div
+                style="margin-bottom: 40px; padding: 15px; background: rgba(0,0,0,0.5); border-radius: 8px; border: 1px solid #444;">
+                <p id="start-disclaimer"
+                    style="color: #e57373; font-size: 0.9rem; line-height: 1.5; margin-bottom: 10px;">⚠️
+                    <strong>Дисклеймер:</strong> Данная игра создана исключительно в образовательных и развлекательных
+                    целях. Она не является финансовым советом или руководством к торговле.
+                </p>
+                <p id="start-audio" style="color: #81C784; font-size: 0.9rem; line-height: 1.5;">🎧 Рекомендуется
+                    использовать наушники для полного погружения.</p>
+            </div>
+            <button class="btn-start" id="btn-start-game" onclick="startGameFromStart()"
+                style="font-size: 1.2rem; padding: 20px 40px;" type="button">НАЧАТЬ ПУТЬ</button>
+        </div>
+    </main>
+
+    <main id="screen-prologue" class="screen">
+        <div class="prologue-cinematic">
+            <img id="prologue-img" src="img/prologue-1.jpg" alt="Prologue Image" class="prologue-img">
+            <div class="prologue-text-box">
+                <p id="prologue-text"></p>
+            </div>
+            <button class="btn-start" id="btn-next-slide" onclick="nextSlide()" type="button">Далее</button>
+            <div class="prologue-dots">
+                <span class="dot active" id="dot-1"></span>
+                <span class="dot" id="dot-2"></span>
+                <span class="dot" id="dot-3"></span>
+                <span class="dot" id="dot-4"></span>
+                <span class="dot" id="dot-5"></span>
+            </div>
+        </div>
+    </main>
+
+    <main id="screen-clans" class="screen">
+        <h1 class="main-title" id="clans-title">Добро пожаловать в Клан Дракона</h1>
+        <p class="subtitle" id="clans-subtitle">Ты — последняя надежда древнего рода.</p>
+
+        <p class="hierarchy-text" id="hierarchy-text">Чтобы победить Ниндзя клана Теней, тебе придётся изучить боевые
+            техники этих кланов.</p>
+
+        <div class="clans-container">
+            <!-- 1. Дракон -->
+            <div class="clan-card our-clan-card" id="card-dragon" onclick="this.classList.toggle('expanded')">
+                <img src="img/clan-dragon.jpg" alt="Dragon Clan" class="clan-img">
+                <h2 class="clan-name" style="color: #4FC3F7;" id="dragon-name">Клан Дракона</h2>
+                <p class="clan-desc" id="dragon-desc"></p>
+            </div>
+
+            <!-- 2. Бык -->
+            <div class="clan-card" id="card-bull" onclick="this.classList.toggle('expanded')">
+                <img src="img/clan-bull.jpg" alt="Bull Clan" class="clan-img">
+                <h2 class="clan-name" style="color: #4CAF50;" id="bull-name">Клан Быков</h2>
+                <p class="clan-desc" id="bull-desc"></p>
+            </div>
+
+            <!-- 3. Медведь -->
+            <div class="clan-card" id="card-bear" onclick="this.classList.toggle('expanded')">
+                <img src="img/clan-bear.jpg" alt="Bear Clan" class="clan-img">
+                <h2 class="clan-name" style="color: #ff6b6b;" id="bear-name">Клан Медведей</h2>
+                <p class="clan-desc" id="bear-desc"></p>
+            </div>
+
+            <!-- 4. Змея -->
+            <div class="clan-card" id="card-snake" onclick="this.classList.toggle('expanded')">
+                <img src="img/clan-snake.jpg" alt="Snake Clan" class="clan-img">
+                <h2 class="clan-name" style="color: #FFC107;" id="snake-name">Клан Змей</h2>
+                <p class="clan-desc" id="snake-desc"></p>
+            </div>
+
+            <!-- 5. Ворон -->
+            <div class="clan-card clan-locked" id="card-raven" onclick="this.classList.toggle('expanded')">
+                <div class="clan-lock-overlay"><span class="lock-mark">?</span><strong>Неизвестная
+                        школа</strong><small>Откроется после испытания</small></div>
+                <img src="img/clan-raven.jpg" alt="Raven Clan" class="clan-img">
+                <h2 class="clan-name" style="color: #9E9E9E;" id="raven-name">Клан Ворона</h2>
+                <p class="clan-desc" id="raven-desc"></p>
+            </div>
+
+            <!-- 6. Носорог -->
+            <div class="clan-card clan-locked" id="card-rhino" onclick="this.classList.toggle('expanded')">
+                <div class="clan-lock-overlay"><span class="lock-mark">?</span><strong>Неизвестная
+                        школа</strong><small>Откроется после испытания</small></div>
+                <img src="img/clan-rhino.jpg" alt="Rhino Clan" class="clan-img">
+                <h2 class="clan-name" style="color: #78909C;" id="rhino-name">Клан Носорога</h2>
+                <p class="clan-desc" id="rhino-desc"></p>
+            </div>
+        </div>
+
+        <button class="btn-start" id="btn-go-choose" onclick="showCharacterSelect()" type="button">Выбрать свой
+            путь</button>
+    </main>
+
+    <main id="screen-selection" class="screen">
+        <div class="main-content-wrapper">
+            <h1 class="main-title" id="main-title-text">Выбери своего героя</h1>
+            <p class="subtitle" id="subtitle-text">Путь ниндзя начинается здесь.</p>
+            <div class="character-container">
+                <div class="character-card" onclick="selectCharacter('male')">
+                    <img src="img/ren-stage8.jpg" alt="Ren">
+                    <h2 class="name-ren" id="name-ren-text">Рен</h2>
+                    <p class="style-name" id="style-ren-text">Свиток Ветра</p>
+                    <ul class="style-desc">
+                        <li id="desc-ren-1">Дерзкий и стремительный</li>
+                        <li id="desc-ren-2">Ищет слабости на ходу</li>
+                        <li id="desc-ren-3">Верен интуиции и скорости</li>
+                    </ul>
+                </div>
+                <div class="character-card" onclick="selectCharacter('female')">
+                    <img src="img/yuki-stage8.jpg" alt="Yuki">
+                    <h2 class="name-yuki" id="name-yuki-text">Юки</h2>
+                    <p class="style-name" id="style-yuki-text">Свиток Горы</p>
+                    <ul class="style-desc">
+                        <li id="desc-yuki-1">Спокойная и проницательная</li>
+                        <li id="desc-yuki-2">Видит картину целиком</li>
+                        <li id="desc-yuki-3">Побеждает выдержкой и умом</li>
+                    </ul>
+                </div>
+            </div>
+            <div style="margin-top: 20px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <!-- Убраны инлайн-стили фона, чтобы кнопки были одинаковыми -->
+                <button class="btn-start" id="btn-open-scrolls" onclick="openScrolls()" type="button">Свитки
+                    Знаний</button>
+                <button class="btn-start" id="btn-open-map" onclick="openMap()" type="button">Карта Мира</button>
+                <button class="btn-start" id="btn-open-codex" onclick="goCodex()" type="button">Кодекс ниндзя</button>
+                <button class="btn-start" id="btn-reset-progress" onclick="resetGameProgress()" type="button">Сбросить
+                    прогресс</button>
+                <button class="btn-start" id="btn-open-settings" onclick="openSettings()" type="button">⚙️
+                    Настройки</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="scroll-modal" class="scroll-modal">
+        <div class="scroll-content">
+            <h2 class="main-title" id="scroll-modal-title" style="font-size: 2rem;">Свитки Знаний</h2>
+            <p class="subtitle" id="scroll-modal-desc" style="font-size: 1rem; margin-bottom: 20px;">Собери все знания
+                кланов, чтобы победить Тень.</p>
+            <div class="scroll-grid">
+                <div class="scroll-item" id="scroll-1" onclick="openScrollInfo('dragon')">
+                    <img src="img/scroll-dragon.jpg" alt="Свиток Дракона" class="scroll-img">
+                    <h3 id="scroll-title-1">Свиток Дракона</h3>
+                    <p class="scroll-status" id="scroll-status-1">Не найден</p>
+                </div>
+                <div class="scroll-item" id="scroll-2" onclick="openScrollInfo('snakes')">
+                    <img src="img/scroll-snakes.jpg" alt="Свиток Змеи" class="scroll-img">
+                    <h3 id="scroll-title-2">Свиток Змеи</h3>
+                    <p class="scroll-status" id="scroll-status-2">Не найден</p>
+                </div>
+                <div class="scroll-item" id="scroll-3" onclick="openScrollInfo('bulls')">
+                    <img src="img/scroll-bulls.jpg" alt="Свиток Быков" class="scroll-img">
+                    <h3 id="scroll-title-3">Свиток Быков</h3>
+                    <p class="scroll-status" id="scroll-status-3">Не найден</p>
+                </div>
+                <div class="scroll-item" id="scroll-4" onclick="openScrollInfo('bears')">
+                    <img src="img/scroll-bears.jpg" alt="Свиток Медведей" class="scroll-img">
+                    <h3 id="scroll-title-4">Свиток Медведей</h3>
+                    <p class="scroll-status" id="scroll-status-4">Не найден</p>
+                </div>
+                <div class="scroll-item" id="scroll-5" onclick="openScrollInfo('raven')">
+                    <img src="img/scroll-raven.jpg" alt="Свиток Ворона" class="scroll-img">
+                    <h3 id="scroll-title-5">Свиток Ворона</h3>
+                    <p class="scroll-status" id="scroll-status-5">Не найден</p>
+                </div>
+                <div class="scroll-item" id="scroll-6" onclick="openScrollInfo('rhino')">
+                    <img src="img/scroll-rhino.jpg" alt="Свиток Носорога" class="scroll-img">
+                    <h3 id="scroll-title-6">Свиток Носорога</h3>
+                    <p class="scroll-status" id="scroll-status-6">Не найден</p>
+                </div>
+                <div class="scroll-item" id="scroll-7" onclick="openScrollInfo('wisdom')">
+                    <img src="img/scroll-wisdom.jpg" alt="Свиток Мудрости" class="scroll-img">
+                    <h3 id="scroll-title-7">Свиток Мудрости</h3>
+                    <p class="scroll-status" id="scroll-status-7">Не найден</p>
+                </div>
+            </div>
+            <div style="margin-top: 20px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <!-- Убран инлайн-стиль фона -->
+                <button class="btn-start" id="btn-scrolls-map" onclick="window.location.href='index.html?openMap=true'"
+                    type="button">Карта Мира</button>
+                <button class="btn-start" id="btn-scrolls-close"
+                    onclick="document.getElementById('scroll-modal').classList.remove('active'); if (typeof showCharacterSelect === 'function') showCharacterSelect();"
+                    type="button">Закрыть</button>
+            </div>
+        </div>
+    </div>
+    <div id="scroll-info-modal" class="scroll-modal">
+        <div class="scroll-content" style="max-width: 500px; text-align: center;">
+            <div id="info-icon" style="font-size: 4rem; margin-bottom: 15px;">📜</div>
+            <h2 id="info-title" class="main-title" style="font-size: 2rem; margin-bottom: 15px;"></h2>
+            <p id="info-text" style="font-size: 1.1rem; color: #ccc; margin-bottom: 25px; line-height: 1.5;"></p>
+            <button class="btn-start" id="btn-scroll-info-back" onclick="closeScrollInfo()" type="button">Назад</button>
+        </div>
+    </div>
+
+    <div id="map-modal" class="map-modal">
+        <div class="map-content">
+            <h2 class="main-title" id="map-modal-title" style="font-size: 2rem; margin-bottom: 10px;">Карта Мира</h2>
+            <div class="map-wrapper">
+                <img src="img/world-map-fog.png" alt="Карта мира, скрытая туманом" class="map-image map-image-fog"
+                    id="map-image-fog">
+                <img src="img/world-map-revealed.png" alt="Карта мира с открытой Долиной"
+                    class="map-image map-image-revealed" id="map-image-revealed">
+                <div class="map-point" id="point-dragon"><span class="map-point-label" id="label-dragon">Глава 1:
+                        Деревня Дракона</span></div>
+                <div class="map-point" id="point-snake"><span class="map-point-label" id="label-snake">Глава 2: Храм
+                        Змеи</span></div>
+                <div class="map-point" id="point-bull"><span class="map-point-label" id="label-bull">Глава 3: Арена
+                        Быков</span></div>
+                <div class="map-point" id="point-bear"><span class="map-point-label" id="label-bear">Глава 4: Логово
+                        Медведей</span></div>
+                <div class="map-point" id="point-raven"><span class="map-point-label" id="label-raven">Глава 5: Тропа
+                        Ворона</span></div>
+                <div class="map-point" id="point-rhino"><span class="map-point-label" id="label-rhino">Глава 6: Земли
+                        Носорога</span></div>
+                <div class="map-point" id="point-shadow"><span class="map-point-label" id="label-shadow">Глава 7:
+                        Теневой Замок</span></div>
+            </div>
+            <button class="btn-start" id="btn-map-close" style="margin-top: 20px;" onclick="closeMap()"
+                type="button">Закрыть</button>
+        </div>
+    </div>
+
+    <div id="confirm-modal" class="scroll-modal" style="z-index: 3000;">
+        <div class="scroll-content" style="max-width: 450px; text-align: center; border-color: #F44336;">
+            <h2 class="main-title" id="confirm-title" style="font-size: 1.8rem; margin-bottom: 15px;">Сброс прогресса
+            </h2>
+            <p id="confirm-text" style="font-size: 1.1rem; color: #ccc; margin-bottom: 25px; line-height: 1.5;">Вы
+                уверены, что хотите полностью сбросить прогресс игры?</p>
+            <div style="display: flex; gap: 15px; justify-content: center;">
+                <button class="btn-start" id="btn-confirm-yes" onclick="executeReset()" type="button">Да,
+                    сбросить</button>
+                <button class="btn-start" id="btn-confirm-no" onclick="closeConfirm()" type="button">Отмена</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="alert-modal" class="scroll-modal" style="z-index: 3000;">
+        <div class="scroll-content" style="max-width: 450px; text-align: center;">
+            <h2 class="main-title" id="alert-modal-title" style="font-size: 1.8rem; margin-bottom: 15px;">Внимание!</h2>
+            <p id="alert-text" style="font-size: 1.1rem; color: #ccc; margin-bottom: 25px; line-height: 1.5;"></p>
+            <button class="btn-start" id="btn-alert-close" onclick="closeAlert()" type="button">Понятно</button>
+        </div>
+    </div>
+    <div id="settings-modal" class="scroll-modal" style="z-index: 3000;">
+        <div class="scroll-content" style="max-width: 400px;">
+            <h2 class="main-title" style="font-size: 1.8rem; margin-bottom: 20px;">Настройки</h2>
+
+            <div style="margin-bottom: 25px; text-align: left; width: 100%;">
+                <label for="volume-slider" style="display: block; margin-bottom: 10px; color: #ccc;">Громкость
+                    музыки</label>
+                <input type="range" id="volume-slider" min="0" max="1" step="0.05" value="0.4"
+                    style="width: 100%; cursor: pointer; accent-color: #FFD700;">
+            </div>
+
+            <div style="display: flex; gap: 15px; justify-content: center; margin-top: 30px;">
+                <button class="btn-start" onclick="closeSettings()" type="button">Закрыть</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="cutscene-modal" class="cutscene-modal">
+        <div class="cutscene-content">
+            <div class="cutscene-visuals">
+                <div id="cutscene-slot-left" class="cutscene-slot cutscene-slot-left">
+                    <img id="cutscene-portrait-left" class="cutscene-card-img" src="" alt="Left Character">
+                </div>
+                <div class="cutscene-stage">
+                    <img id="cutscene-img" class="cutscene-img" src="" alt="Cutscene">
+                </div>
+                <div id="cutscene-slot-right" class="cutscene-slot cutscene-slot-right">
+                    <img id="cutscene-portrait" class="cutscene-card-img" src="" alt="Right Character">
+                </div>
+            </div>
+            <div class="cutscene-text-box">
+                <div id="cutscene-speaker" class="cutscene-speaker"></div>
+                <p id="cutscene-text"></p>
+            </div>
+            <div class="cutscene-footer">
+                <span class="cutscene-counter" id="cutscene-counter"></span>
+                <div style="display: flex; gap: 15px;">
+                    <button class="btn-start" id="cutscene-skip-btn" onclick="skipCutscene()"
+                        style="border-color: #666; color: #aaa;" type="button">Пропустить</button>
+                    <button class="btn-start" id="cutscene-next-btn" onclick="nextCutsceneSlide()"
+                        type="button">Далее</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="screen-certificate" class="screen">
+        <div class="certificate-container">
+            <img id="certificate-img" src="img/certificate-bg-ru.jpg" alt="Сертификат Мастера"
+                class="certificate-full-img">
+
+            <div class="cert-actions">
+                <!-- Исправлен ID кнопки на btn-download-certificate, чтобы JS её нашел и не создавал дубликат -->
+                <button type="button" class="btn-start" id="btn-cert-main-menu"
+                    onclick="window.location.href='index.html?openMenu=true'">В главное меню</button>
+                <button type="button" class="btn-start" id="btn-cert-print"
+                    onclick="window.print()">Распечатать</button>
+                <button type="button" class="btn-start" id="btn-download-certificate">Скачать</button>
+            </div>
+        </div>
+    </div>
+
+    <audio id="bg-music" src="audio/music-menu.mp3"></audio>
+
+    <!-- Звук клика -->
+    <audio id="click-sound" src="audio/click.mp3" preload="auto"></audio>
+
+    <script src="js/core/storage.js"></script>
+    <script src="js/core/audio.js"></script>
+    <script src="js/core/i18n.js"></script>
+    <script src="js/core/ui.js"></script>
+    <script src="js/core/scrolls.js"></script>
+    <script src="js/core/saga-highlight.js"></script>
+    <script src="js/story.js"></script>
+    <script src="js/cutscene.js"></script>
+    <script src="js/gender.js"></script>
+    <script src="js/certificate.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- Скрипт для проигрывания звука при клике на кнопки -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const clickSound = document.getElementById('click-sound');
+
+            if (clickSound) {
+                document.body.addEventListener('click', (e) => {
+                    const targetButton = e.target.closest('button, .btn-start, .character-card, .clan-card');
+
+                    if (targetButton && !targetButton.disabled) {
+                        const bgMusic = document.getElementById('bg-music');
+                        if (bgMusic) {
+                            clickSound.volume = bgMusic.volume;
+                        }
+
+                        clickSound.currentTime = 0;
+                        clickSound.play().catch(err => console.log('Звук заблокирован браузером:', err));
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

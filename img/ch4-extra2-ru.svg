@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+            <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="55%" stop-color="#0d151b"/>
+      <stop offset="100%" stop-color="#160e24"/>
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#2e0f17" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#fda4af" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#be123c" stop-opacity="0.38"/>
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" stroke="url(#frameGrad)"/>
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)"/>
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="2.5"/>
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#c084fc" stroke-width="1.5"/>
+  </g>
+  
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)"  stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowRad)"  stroke="url(#frameGrad)"/>
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#c084fc" stroke-opacity="0.40" stroke-width="1.5" />
+
+    <rect x="52" y="42" width="235" height="32" rx="16" fill="#c084fc" fill-opacity="0.14" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="169.5" y="63" text-anchor="middle" fill="#fda4af" font-family="Arial, sans-serif" font-size="13" font-weight="700">ГЛАВА 4 • ДОП. МАТЕРИАЛ 2</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Arial, sans-serif" font-size="25" font-weight="700">Дивергенция как предупреждение</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Медвежья и бычья дивергенция: свечи, линия тренда и панель RSI</text>
+
+    <!-- LEFT CARD: BEARISH DIVERGENCE -->
+    <rect x="54" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="194" fill="#fda4af" font-size="14" font-weight="700" font-family="Arial, sans-serif">МЕДВЕЖЬЯ ДИВЕРГЕНЦИЯ</text>
+    <line x1="76" y1="385" x2="562" y2="385" stroke="#334155" stroke-width="1.2" />
+    <text x="80" y="403" fill="#94a3b8" font-size="11" font-weight="700" font-family="Arial, sans-serif">RSI</text>
+
+    <g><line x1="95" y1="355" x2="95" y2="368" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="89" y="315" width="12" height="30" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="135" y1="325" x2="135" y2="338" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="129" y="285" width="12" height="30" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="175" y1="295" x2="175" y2="308" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="169" y="255" width="12" height="30" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="210" y1="232" x2="210" y2="280" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="204" y="240" width="12" height="28" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="250" y1="278" x2="250" y2="305" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="244" y="268" width="12" height="24" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="290" y1="298" x2="290" y2="312" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="284" y="265" width="12" height="27" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="330" y1="272" x2="330" y2="285" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="324" y="245" width="12" height="20" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="370" y1="252" x2="370" y2="282" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="364" y="245" width="12" height="23" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="405" y1="275" x2="405" y2="288" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="399" y="235" width="12" height="33" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="435" y1="212" x2="435" y2="268" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="429" y="220" width="12" height="35" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="475" y1="262" x2="475" y2="310" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="469" y="255" width="12" height="40" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="515" y1="302" x2="515" y2="345" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="509" y="295" width="12" height="37" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <line x1="210" y1="232" x2="435" y2="212" stroke="#34d399" stroke-dasharray="5,4" stroke-width="2" />
+    <text x="435" y="198" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700" font-family="Arial, sans-serif">Цена: выше пик</text>
+
+    <line x1="80" y1="422" x2="558" y2="422" stroke="#334155" stroke-dasharray="4,4" stroke-width="1" />
+    <line x1="80" y1="455" x2="558" y2="455" stroke="#fbbf24" stroke-dasharray="5,5" stroke-width="1.1" stroke-opacity="0.7" />
+    <line x1="80" y1="538" x2="558" y2="538" stroke="#334155" stroke-dasharray="4,4" stroke-width="1" />
+    <polyline points="95,515 135,485 175,462 210,432 250,468 290,482 330,465 370,478 405,462 435,455 475,492 515,518" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="210" y1="432" x2="435" y2="455" stroke="#fb7185" stroke-dasharray="5,4" stroke-width="2" />
+    <text x="435" y="476" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="700" font-family="Arial, sans-serif">RSI: ниже пик</text>
+    <text x="80" y="586" fill="#cbd5e1" font-size="13" font-family="Arial, sans-serif">Выше максимум цены, ниже максимум RSI</text>
+
+    <!-- RIGHT CARD: BULLISH DIVERGENCE -->
+    <rect x="616" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="642" y="194" fill="#fda4af" font-size="14" font-weight="700" font-family="Arial, sans-serif">БЫЧЬЯ ДИВЕРГЕНЦИЯ</text>
+    <line x1="638" y1="445" x2="1124" y2="445" stroke="#334155" stroke-width="1.2" />
+    <text x="642" y="463" fill="#94a3b8" font-size="11" font-weight="700" font-family="Arial, sans-serif">RSI</text>
+
+    <g><line x1="655" y1="240" x2="655" y2="290" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="649" y="248" width="12" height="30" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="690" y1="285" x2="690" y2="328" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="684" y="278" width="12" height="37" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="722" y1="322" x2="722" y2="355" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="716" y="315" width="12" height="27" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="755" y1="348" x2="755" y2="395" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="749" y="355" width="12" height="27" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="795" y1="388" x2="795" y2="398" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="789" y="352" width="12" height="30" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="835" y1="358" x2="835" y2="370" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="829" y="325" width="12" height="27" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="875" y1="335" x2="875" y2="368" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="869" y="325" width="12" height="30" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="915" y1="362" x2="915" y2="398" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="909" y="355" width="12" height="30" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="950" y1="392" x2="950" y2="418" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="944" y="385" width="12" height="20" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="985" y1="412" x2="985" y2="432" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="979" y="402" width="12" height="16" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="1025" y1="408" x2="1025" y2="418" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="1019" y="368" width="12" height="34" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="1065" y1="375" x2="1065" y2="385" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="1059" y="335" width="12" height="33" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <line x1="755" y1="395" x2="985" y2="432" stroke="#fb7185" stroke-dasharray="5,4" stroke-width="2" />
+    <text x="985" y="438" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="700" font-family="Arial, sans-serif">Цена: ниже дно</text>
+
+    <line x1="642" y1="478" x2="1120" y2="478" stroke="#334155" stroke-dasharray="4,4" stroke-width="1" />
+    <line x1="642" y1="505" x2="1120" y2="505" stroke="#fbbf24" stroke-dasharray="5,5" stroke-width="1.1" stroke-opacity="0.7" />
+    <line x1="642" y1="552" x2="1120" y2="552" stroke="#334155" stroke-dasharray="4,4" stroke-width="1" />
+    <polyline points="655,485 690,502 722,522 755,542 795,512 835,492 875,510 915,525 950,518 985,514 1025,492 1065,478" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="755" y1="542" x2="985" y2="514" stroke="#34d399" stroke-dasharray="5,4" stroke-width="2" />
+    <text x="985" y="502" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700" font-family="Arial, sans-serif">RSI: выше дно</text>
+    <text x="642" y="586" fill="#cbd5e1" font-size="13" font-family="Arial, sans-serif">Ниже минимум цены, выше минимум RSI</text>
+  </g>
+</svg>

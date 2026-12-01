@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" />
+      <stop offset="55%" stop-color="#0d151b" />
+      <stop offset="100%" stop-color="#1f1209" />
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="#221538" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRad" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#221538" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#5b21b6" stop-opacity="0.38" />
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" stroke="url(#frameGrad)" />
+    </clipPath>
+    <clipPath id="clip">
+      <rect x="16" y="16" width="1168" height="643" rx="20" />
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#f97316" stroke-width="1.5" />
+  </g>
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowRad)" stroke="url(#frameGrad)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#f97316" stroke-opacity="0.40" stroke-width="1.5" />
+
+    <rect x="52" y="42" width="275" height="32" rx="16" fill="#f97316" fill-opacity="0.14" stroke="#f97316" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="189.5" y="63" text-anchor="middle" fill="#c4b5fd" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">CHAPTER 7 • TEST 3</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">False Support Breakdown with Reclaim</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="14">Stop Past Sweep Wick &amp;Target at Upper Edge</text>
+
+    <rect x="54" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#c4b5fd" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="194" fill="#ddd6fe" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">SWEEP &amp;RECLAIM INTO STRUCTURE</text>
+    <line x1="80" y1="255" x2="558" y2="255" stroke="#c4b5fd" stroke-dasharray="6,4" stroke-width="1.2" />
+    <text x="554" y="246" text-anchor="end" fill="#c4b5fd" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Upper Boundary</text>
+    <line x1="80" y1="395" x2="558" y2="395" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="6,4" />
+    <text x="554" y="386" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Support</text>
+    <g>
+      <line x1="140" y1="315" x2="140" y2="370" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="133.0" y="328.0" width="14" height="36.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="250" y1="345" x2="250" y2="388" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="243.0" y="358.0" width="14" height="26.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="360" y1="380" x2="360" y2="468" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="353.0" y="390.0" width="14" height="16.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="470" y1="365" x2="470" y2="412" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="463.0" y="378.0" width="14" height="34.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <rect x="134.0" y="539.0" width="12" height="19" rx="2" fill="#f43f5e" fill-opacity="0.52" stroke="#fb7185" stroke-width="1.1" />
+    <rect x="244.0" y="542.0" width="12" height="16" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1" />
+    <rect x="354.0" y="526.0" width="12" height="32" rx="2" fill="#f43f5e" fill-opacity="0.52" stroke="#fb7185" stroke-width="1.1" />
+    <rect x="464.0" y="528.0" width="12" height="30" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1" />
+    <text x="80" y="592" fill="#cbd5e1" font-size="13" font-family="Inter, Arial, sans-serif">Support pierce with sweep wick &amp;reclaim</text>
+
+    <rect x="616" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#c4b5fd" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="642" y="194" fill="#ddd6fe" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">STOP PAST WICK &amp;UPPER TARGET</text>
+    <line x1="642" y1="255" x2="1120" y2="255" stroke="#34d399" stroke-width="1.5" stroke-dasharray="6,4" />
+    <text x="1114" y="246" text-anchor="end" fill="#34d399" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">TP: Upper Boundary</text>
+    <rect x="642" y="455" width="478" height="28" rx="6" fill="#f43f5e" fill-opacity="0.15" stroke="#fb7185" stroke-dasharray="5,4" stroke-width="1.2" />
+    <text x="1114" y="473" text-anchor="end" fill="#fb7185" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">SL Beyond Sweep Wick</text>
+    <g>
+      <line x1="700" y1="372" x2="700" y2="462" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="693.0" y="385.0" width="14" height="28.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="820" y1="362" x2="820" y2="412" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="813.0" y="374.0" width="14" height="34.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="940" y1="312" x2="940" y2="372" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="933.0" y="324.0" width="14" height="44.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="1050" y1="255" x2="1050" y2="312" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="1043.0" y="266.0" width="14" height="42.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <text x="642" y="592" fill="#cbd5e1" font-size="13" font-family="Inter, Arial, sans-serif">Stop past sweep wick, target at upper boundary</text>
+  </g>
+</svg>

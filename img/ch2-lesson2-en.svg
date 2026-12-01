@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+          <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="55%" stop-color="#0d151b"/>
+      <stop offset="100%" stop-color="#1b160b"/>
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#262e10" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#84cc16" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#bef264" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4d7c0f" stop-opacity="0.38"/>
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" stroke="url(#frameGrad)"/>
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)"/>
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#84cc16" stroke-opacity="0.28" stroke-width="2.5"/>
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#fbbf24" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)"  stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)"  stroke="url(#frameGrad)"/>
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#84cc16" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#fbbf24" stroke-width="1.5" />
+
+    <rect x="52" y="42" width="235" height="32" rx="16" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="169.5" y="63" text-anchor="middle" fill="#bef264" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">CHAPTER 2 • LESSON 2</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">Accumulation and Distribution</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="14">Possible sideways phases at the base after a decline and near the top after a rise</text>
+
+    <rect x="54" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#a3e635" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="196" fill="#d9f99d" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">POSSIBLE ACCUMULATION (AT THE BASE)</text>
+    <text x="80" y="217" fill="#94a3b8" font-size="12" font-family="Inter, Arial, sans-serif">After a decline, price holds in a sideways range near the lower zone</text>
+
+    <line x1="255" y1="340" x2="558" y2="340" stroke="#fbbf24" stroke-dasharray="6,5" stroke-width="1.3" stroke-opacity="0.75" />
+    <text x="554" y="332" text-anchor="end" fill="#fbbf24" font-size="10.5" font-family="Inter, Arial, sans-serif">Top of Accumulation Range</text>
+    <line x1="255" y1="455" x2="558" y2="455" stroke="#34d399" stroke-dasharray="6,5" stroke-width="1.4" stroke-opacity="0.8" />
+    <text x="554" y="470" text-anchor="end" fill="#bef264" font-size="10.5" font-family="Inter, Arial, sans-serif">Base / Support</text>
+
+    <g filter="url(#candleGlow)">
+      <line x1="100" y1="252" x2="100" y2="305" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="93" y="260" width="14" height="34" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="145" y1="298" x2="145" y2="355" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="138" y="306" width="14" height="38" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="190" y1="346" x2="190" y2="405" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="183" y="354" width="14" height="38" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="235" y1="392" x2="235" y2="452" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="228" y="400" width="14" height="38" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+
+    <g filter="url(#candleGlow)">
+      <line x1="280" y1="402" x2="280" y2="452" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="273" y="414" width="14" height="26" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="325" y1="345" x2="325" y2="415" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="318" y="354" width="14" height="44" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="370" y1="385" x2="370" y2="453" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="363" y="398" width="14" height="42" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="415" y1="343" x2="415" y2="405" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="408" y="352" width="14" height="38" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="460" y1="392" x2="460" y2="452" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="453" y="404" width="14" height="36" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="505" y1="346" x2="505" y2="402" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="498" y="356" width="14" height="34" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <text x="80" y="582" fill="#cbd5e1" font-size="13" font-family="Inter, Arial, sans-serif">Sideways phase after a decline near the lower boundary</text>
+
+    <rect x="616" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#a3e635" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="642" y="196" fill="#d9f99d" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">POSSIBLE DISTRIBUTION (NEAR THE TOP)</text>
+    <text x="642" y="217" fill="#94a3b8" font-size="12" font-family="Inter, Arial, sans-serif">After a rise, price moves in a sideways range near the upper zone</text>
+
+    <line x1="815" y1="255" x2="1120" y2="255" stroke="#fbbf24" stroke-dasharray="6,5" stroke-width="1.4" stroke-opacity="0.8" />
+    <text x="1116" y="246" text-anchor="end" fill="#fbbf24" font-size="10.5" font-family="Inter, Arial, sans-serif">Top / Resistance</text>
+    <line x1="815" y1="365" x2="1120" y2="365" stroke="#fb7185" stroke-dasharray="6,5" stroke-width="1.3" stroke-opacity="0.75" />
+    <text x="1116" y="380" text-anchor="end" fill="#a3e635" font-size="10.5" font-family="Inter, Arial, sans-serif">Bottom of Distribution Range</text>
+
+    <g filter="url(#candleGlow)">
+      <line x1="662" y1="405" x2="662" y2="462" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="655" y="414" width="14" height="38" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="707" y1="355" x2="707" y2="412" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="700" y="364" width="14" height="38" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="752" y1="305" x2="752" y2="362" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="745" y="314" width="14" height="38" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="797" y1="258" x2="797" y2="315" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="790" y="266" width="14" height="38" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+
+    <g filter="url(#candleGlow)">
+      <line x1="842" y1="257" x2="842" y2="315" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="835" y="266" width="14" height="36" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="887" y1="305" x2="887" y2="362" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="880" y="316" width="14" height="34" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="932" y1="258" x2="932" y2="318" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="925" y="268" width="14" height="38" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="977" y1="304" x2="977" y2="362" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="970" y="314" width="14" height="36" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="1022" y1="257" x2="1022" y2="316" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="1015" y="266" width="14" height="38" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="1067" y1="308" x2="1067" y2="362" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="1060" y="318" width="14" height="32" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <text x="642" y="582" fill="#cbd5e1" font-size="13" font-family="Inter, Arial, sans-serif">Sideways phase after a rise near the upper boundary</text>
+  </g>
+</svg>

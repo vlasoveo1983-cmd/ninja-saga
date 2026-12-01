@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+              <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="55%" stop-color="#0d151b"/>
+      <stop offset="100%" stop-color="#1b160b"/>
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#262e10" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#84cc16" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#bef264" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4d7c0f" stop-opacity="0.38"/>
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" stroke="url(#frameGrad)"/>
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)"/>
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#84cc16" stroke-opacity="0.28" stroke-width="2.5"/>
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#fbbf24" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)"  stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)"  stroke="url(#frameGrad)"/>
+    <line x1="130" y1="115" x2="130" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="220" y1="115" x2="220" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="310" y1="115" x2="310" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="400" y1="115" x2="400" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="490" y1="115" x2="490" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="580" y1="115" x2="580" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="670" y1="115" x2="670" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="760" y1="115" x2="760" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="850" y1="115" x2="850" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="940" y1="115" x2="940" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="1030" y1="115" x2="1030" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="110" y1="145" x2="1130" y2="145" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="110" y1="217" x2="1130" y2="217" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="110" y1="289" x2="1130" y2="289" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="110" y1="361" x2="1130" y2="361" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="110" y1="433" x2="1130" y2="433" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="110" y1="505" x2="1130" y2="505" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#84cc16" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#fbbf24" stroke-width="1.5" />
+    <rect x="52" y="42" width="245" height="32" rx="16" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="174.5" y="63" text-anchor="middle" fill="#bef264" font-family="sans-serif" font-size="13" font-weight="bold">CHAPTER 2 • ADVANCED 1</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="sans-serif" font-size="25" font-weight="bold">Range Indicators: Bollinger Bands and RSI</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="sans-serif" font-size="14">Bollinger Bands show volatility squeeze and expansion; RSI marks extremes without standalone signals</text>
+
+    <rect x="54" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#a3e635" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="196" fill="#bef264" font-size="15" font-weight="bold" font-family="sans-serif">BOLLINGER BANDS (SQUEEZE &amp; EXPANSION)</text>
+    <text x="80" y="218" fill="#cbd5e1" font-size="12.5" font-family="sans-serif">Tight bands show squeeze; push to outer band shows expansion</text>
+    <polygon points="95,337 138,340 181,346 224,357 267,371 310,376 353,370 396,354 439,332 482,308 525,287 525,423 482,428 439,428 396,422 353,414 310,412 267,415 224,425 181,434 138,444 95,453" fill="#a3e635" fill-opacity="0.10" />
+    <path d="M 95,337 L 138,340 L 181,346 L 224,357 L 267,371 L 310,376 L 353,370 L 396,354 L 439,332 L 482,308 L 525,287" fill="none" stroke="#84cc16" stroke-width="1.8" stroke-dasharray="6 4" />
+    <path d="M 95,453 L 138,444 L 181,434 L 224,425 L 267,415 L 310,412 L 353,414 L 396,422 L 439,428 L 482,428 L 525,423" fill="none" stroke="#84cc16" stroke-width="1.8" stroke-dasharray="6 4" />
+    <g filter="url(#candleGlow)">
+      <line x1="95" y1="425" x2="95" y2="462" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="88.5" y="432" width="13" height="22" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="138" y1="355" x2="138" y2="425" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="131.5" y="365" width="13" height="52" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="181" y1="348" x2="181" y2="412" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="174.5" y="358" width="13" height="42" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="224" y1="385" x2="224" y2="445" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="217.5" y="395" width="13" height="42" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="267" y1="378" x2="267" y2="418" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="260.5" y="386" width="13" height="22" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="310" y1="376" x2="310" y2="410" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="303.5" y="384" width="13" height="16" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="353" y1="374" x2="353" y2="412" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="346.5" y="382" width="13" height="20" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="396" y1="355" x2="396" y2="398" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="389.5" y="365" width="13" height="24" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="439" y1="325" x2="439" y2="368" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="432.5" y="335" width="13" height="26" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="482" y1="298" x2="482" y2="342" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="475.5" y="308" width="13" height="28" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="525" y1="282" x2="525" y2="325" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="518.5" y="292" width="13" height="24" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <text x="80" y="576" fill="#94a3b8" font-size="12.5" font-family="sans-serif">Range boundaries and price reaction always come first.</text>
+
+    <rect x="616" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#a3e635" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="642" y="196" fill="#fbbf24" font-size="15" font-weight="bold" font-family="sans-serif">RSI (RANGE EXTREMES, NOT STANDALONE SIGNALS)</text>
+    <text x="642" y="218" fill="#cbd5e1" font-size="12.5" font-family="sans-serif">70 / 30 levels hint at edges, but turns need confirmation</text>
+    <rect x="642" y="275" width="478" height="20" fill="#fb7185" fill-opacity="0.10" />
+    <rect x="642" y="475" width="478" height="20" fill="#34d399" fill-opacity="0.10" />
+    <line x1="642" y1="295" x2="1120" y2="295" stroke="#fb7185" stroke-dasharray="6 5" stroke-width="1.4" />
+    <line x1="642" y1="395" x2="1120" y2="395" stroke="#94a3b8" stroke-opacity="0.35" stroke-dasharray="4 5" stroke-width="1.2" />
+    <line x1="642" y1="495" x2="1120" y2="495" stroke="#34d399" stroke-dasharray="6 5" stroke-width="1.4" />
+    <text x="1116" y="288" text-anchor="end" fill="#a3e635" font-size="11.5" font-weight="bold" font-family="sans-serif">70 (Edge)</text>
+    <text x="1116" y="389" text-anchor="end" fill="#94a3b8" font-size="11" font-family="sans-serif">50</text>
+    <text x="1116" y="511" text-anchor="end" fill="#bef264" font-size="11.5" font-weight="bold" font-family="sans-serif">30 (Edge)</text>
+    <g filter="url(#candleGlow)">
+      <path d="M 655,465 L 700,410 L 745,340 L 790,385 L 835,482 L 880,430 L 925,355 L 970,282 L 1015,288 L 1060,322 L 1105,365" fill="none" stroke="#84cc16" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <circle cx="835" cy="482" r="5" fill="#34d399" />
+    <circle cx="970" cy="282" r="5" fill="#fb7185" />
+    <text x="642" y="576" fill="#94a3b8" font-size="12.5" font-family="sans-serif">Overbought or oversold alone is not an entry signal.</text>
+  </g>
+</svg>

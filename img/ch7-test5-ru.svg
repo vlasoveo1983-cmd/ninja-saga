@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" />
+      <stop offset="55%" stop-color="#0d151b" />
+      <stop offset="100%" stop-color="#1f1209" />
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="#221538" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRad" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#221538" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#5b21b6" stop-opacity="0.38" />
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" stroke="url(#frameGrad)" />
+    </clipPath>
+    <clipPath id="clip">
+      <rect x="16" y="16" width="1168" height="643" rx="20" />
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#f97316" stroke-width="1.5" />
+  </g>
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowRad)" stroke="url(#frameGrad)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#f97316" stroke-opacity="0.40" stroke-width="1.5" />
+
+    <rect x="52" y="42" width="275" height="32" rx="16" fill="#f97316" fill-opacity="0.14" stroke="#f97316" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="189.5" y="63" text-anchor="middle" fill="#c4b5fd" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">ГЛАВА 7 • ТЕСТ 5</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">Пробой на слабом объёме с R:R 1:0.5</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="14">Распознавание ложного/невыгодного сетапа и отказ</text>
+
+    <rect x="54" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#c4b5fd" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="194" fill="#ddd6fe" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">ПРОБОЙ БЕЗ ОБЪЁМА</text>
+    <line x1="80" y1="310" x2="558" y2="310" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="6,4" />
+    <text x="554" y="301" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Level Tested</text>
+    <g>
+      <line x1="130" y1="345" x2="130" y2="385" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="123.0" y="355.0" width="14" height="28.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="235" y1="322" x2="235" y2="358" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="228.0" y="332.0" width="14" height="24.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="340" y1="302" x2="340" y2="332" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="333.0" y="310.0" width="14" height="14.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="445" y1="292" x2="445" y2="322" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="438.0" y="300.0" width="14" height="12.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <rect x="124.0" y="536.0" width="12" height="22" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1" />
+    <rect x="229.0" y="540.0" width="12" height="18" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1" />
+    <rect x="334.0" y="549.0" width="12" height="9" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1" />
+    <rect x="439.0" y="552.0" width="12" height="6" rx="2" fill="#10b981" fill-opacity="0.52" stroke="#34d399" stroke-width="1.1" />
+    <text x="80" y="592" fill="#cbd5e1" font-size="13" font-family="Inter, Arial, sans-serif">Выход за уровень на слабом объёме</text>
+
+    <rect x="616" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#c4b5fd" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="642" y="194" fill="#ddd6fe" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">R:R 1:0.5 → ОТКАЗ (NO TRADE)</text>
+    <rect x="642" y="286" width="478" height="22" rx="6" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-dasharray="4,4" stroke-width="1.1" />
+    <text x="1114" y="301" text-anchor="end" fill="#34d399" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">TP (+0.5R)</text>
+    <rect x="642" y="308" width="478" height="44" rx="6" fill="#f43f5e" fill-opacity="0.16" stroke="#fb7185" stroke-dasharray="4,4" stroke-width="1.2" />
+    <text x="1114" y="347" text-anchor="end" fill="#fb7185" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">SL (-1.0R) → Poor R:R 1:0.5</text>
+    <rect x="745" y="392" width="275" height="60" rx="14" fill="#f43f5e" fill-opacity="0.14" stroke="#fb7185" stroke-width="1.6" />
+    <text x="882.5" y="429" text-anchor="middle" fill="#fb7185" font-size="22" font-weight="700" font-family="Inter, Arial, sans-serif">NO TRADE</text>
+    <text x="642" y="592" fill="#cbd5e1" font-size="13" font-family="Inter, Arial, sans-serif">Невыгодное соотношение R:R 1:0.5 и слабый объём</text>
+  </g>
+</svg>

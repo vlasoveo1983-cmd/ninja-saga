@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" />
+      <stop offset="55%" stop-color="#0d151b" />
+      <stop offset="100%" stop-color="#0b1c1a" />
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.26" />
+      <stop offset="65%" stop-color="#112233" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0369a1" stop-opacity="0.38" />
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" />
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#2dd4bf" stroke-width="1.5" />
+  </g>
+  <g clip-path="url(#cardClip)">
+    <rect x="52" y="42" width="265" height="32" rx="16" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="184.5" y="63" text-anchor="middle" fill="#7dd3fc" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">ГЛАВА 6 • УРОК 3</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">Соотношение риск / прибыль (R:R)</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="14">Потенциальная прибыль больше риска у реального уровня — важна серия сделок</text>
+
+    <rect x="54" y="162" width="600" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#94a3b8" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="198" fill="#cbd5e1" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">ЗОНА ПРИБЫЛИ И РИСКА</text>
+    <rect x="80" y="232" width="548" height="110" fill="#10b981" fill-opacity="0.20" stroke="#34d399" stroke-dasharray="5,4" stroke-width="1.2" />
+    <text x="624" y="252" text-anchor="end" fill="#34d399" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">TP (1:2+ • реальный уровень)</text>
+
+    <line x1="80" y1="342" x2="628" y2="342" stroke="#64b5f6" stroke-width="2" />
+    <text x="624" y="332" text-anchor="end" fill="#64b5f6" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Вход</text>
+
+    <rect x="80" y="342" width="548" height="56" fill="#ef5350" fill-opacity="0.22" stroke="#f87171" stroke-dasharray="5,4" stroke-width="1.2" />
+    <text x="624" y="388" text-anchor="end" fill="#fca5a5" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Стоп (1R)</text>
+
+    <polyline points="110,432 215,372 335,342 465,282 595,232" fill="none" stroke="#fbbf24" stroke-width="2.8" stroke-linejoin="round" filter="url(#candleGlow)" />
+    <circle cx="335" cy="342" r="6" fill="#38bdf8" stroke="#f8fafc" stroke-width="2" />
+    <text x="80" y="586" fill="#94a3b8" font-size="11" font-family="Inter, Arial, sans-serif">Цель опирается на реальный уровень графика, а не «в пустоту»</text>
+
+    <rect x="676" y="162" width="470" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#94a3b8" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="702" y="198" fill="#cbd5e1" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">РИСК (1R) VS ПРИБЫЛЬ (2R+)</text>
+    <line x1="715" y1="505" x2="1105" y2="505" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="1.5" />
+
+    <rect x="760" y="415" width="110" height="90" rx="10" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    <text x="815" y="466" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700" font-family="Inter, Arial, sans-serif">Риск 1R</text>
+
+    <rect x="935" y="255" width="120" height="250" rx="10" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    <text x="995" y="386" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700" font-family="Inter, Arial, sans-serif">Прибыль 2R+</text>
+
+    <text x="702" y="586" fill="#94a3b8" font-size="11" font-family="Inter, Arial, sans-serif">Асимметрия в пользу прибыли поддерживает результат на серии сделок</text>
+  </g>
+</svg>

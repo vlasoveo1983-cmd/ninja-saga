@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" />
+      <stop offset="55%" stop-color="#0d151b" />
+      <stop offset="100%" stop-color="#0b1c1a" />
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.26" />
+      <stop offset="65%" stop-color="#112233" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0369a1" stop-opacity="0.38" />
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" />
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#2dd4bf" stroke-width="1.5" />
+  </g>
+  <g clip-path="url(#cardClip)">
+    <rect x="52" y="42" width="265" height="32" rx="16" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="184.5" y="63" text-anchor="middle" fill="#7dd3fc" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">ГЛАВА 6 • ДОП. МАТЕРИАЛ 2</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">Торговый план и журнал сделок</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="14">Сценарий, отмена, цель и риск до входа; разбор соблюдения плана на серии сделок</text>
+
+    <rect x="54" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#94a3b8" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="198" fill="#cbd5e1" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">СТРУКТУРА СДЕЛКИ ПО ПЛАНУ</text>
+
+    <line x1="80" y1="244" x2="558" y2="244" stroke="#34d399" stroke-dasharray="6,5" stroke-width="1.4" />
+    <text x="554" y="235" text-anchor="end" fill="#86efac" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">TP2 (1.618)</text>
+
+    <line x1="80" y1="286" x2="558" y2="286" stroke="#34d399" stroke-dasharray="6,5" stroke-width="1.4" />
+    <text x="554" y="277" text-anchor="end" fill="#34d399" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">TP1 (1.0)</text>
+
+    <line x1="80" y1="366" x2="558" y2="366" stroke="#64b5f6" stroke-width="2" />
+    <text x="554" y="357" text-anchor="end" fill="#64b5f6" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Вход</text>
+
+    <rect x="80" y="366" width="478" height="54" fill="#ef5350" fill-opacity="0.22" stroke="#f87171" stroke-dasharray="5,4" stroke-width="1.2" />
+    <text x="554" y="409" text-anchor="end" fill="#fca5a5" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Отмена / Стоп</text>
+
+    <polyline points="105,448 195,286 305,366 415,286 495,244 542,258" fill="none" stroke="#fbbf24" stroke-width="2.8" stroke-linejoin="round" filter="url(#candleGlow)" />
+    <circle cx="305" cy="366" r="6" fill="#38bdf8" stroke="#f8fafc" stroke-width="2" />
+    <text x="80" y="586" fill="#94a3b8" font-size="11" font-family="Inter, Arial, sans-serif">Записываем до входа: сценарий, отмену, цель и допустимый риск</text>
+
+    <rect x="616" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#94a3b8" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="642" y="198" fill="#cbd5e1" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">ПЛАН ДО ВХОДА И ЖУРНАЛ</text>
+
+    <rect x="642" y="222" width="478" height="84" rx="12" fill="#131b29" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" />
+    <text x="666" y="270" fill="#7dd3fc" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">1. Запиши сценарий входа и уровень отмены идеи</text>
+
+    <rect x="642" y="322" width="478" height="84" rx="12" fill="#131b29" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="1.2" />
+    <text x="666" y="370" fill="#ffd54f" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">2. Определи цель и допустимый риск ДО сделки</text>
+
+    <rect x="642" y="422" width="478" height="84" rx="12" fill="#1c2a24" stroke="#34d399" stroke-opacity="0.4" stroke-width="1.2" />
+    <text x="666" y="470" fill="#86efac" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">3. Отметь соблюдение плана и ошибки на серии сделок</text>
+    <text x="642" y="586" fill="#94a3b8" font-size="11" font-family="Inter, Arial, sans-serif">Важно: следовал ли плану, а не только заработал ли</text>
+  </g>
+</svg>

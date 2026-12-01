@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+            <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" />
+      <stop offset="55%" stop-color="#0d151b" />
+      <stop offset="100%" stop-color="#160e24" />
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="#2e0f17" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#fda4af" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#be123c" stop-opacity="0.38" />
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" stroke="url(#frameGrad)" />
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#c084fc" stroke-width="1.5" />
+  </g>
+  
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowRad)" stroke="url(#frameGrad)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#c084fc" stroke-opacity="0.40" stroke-width="1.5" />
+    <rect x="52" y="42" width="235" height="32" rx="16" fill="#c084fc" fill-opacity="0.14" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="169.5" y="63" text-anchor="middle" fill="#fda4af" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">ГЛАВА 4 • ТЕСТ 2</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">Разбор структуры вершины и пробоя</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="14">Посмотри на динамику пиков и пробой ключевого уровня</text>
+    <rect x="54" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="196" fill="#fda4af" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">ТРИ ВЕРШИНЫ</text>
+    <line x1="80" y1="270" x2="558" y2="270" stroke="#fbbf24" stroke-dasharray="6,5" stroke-width="1.3" stroke-opacity="0.7" />
+    <line x1="80" y1="475" x2="558" y2="475" stroke="#fb7185" stroke-dasharray="6,5" stroke-width="1.3" stroke-opacity="0.6" />
+    <g>
+      <line x1="105" y1="375" x2="105" y2="445" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="98.0" y="385.0" width="14" height="50.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="150" y1="320" x2="150" y2="395" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="143.0" y="330.0" width="14" height="55.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="195" y1="285" x2="195" y2="340" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="188.0" y="295.0" width="14" height="35.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="240" y1="290" x2="240" y2="365" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="233.0" y="295.0" width="14" height="60.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="285" y1="228" x2="285" y2="362" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="278.0" y="240.0" width="14" height="115.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="330" y1="235" x2="330" y2="285" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="323.0" y="240.0" width="14" height="35.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="375" y1="270" x2="375" y2="375" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="368.0" y="275.0" width="14" height="90.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="420" y1="282" x2="420" y2="372" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="413.0" y="292.0" width="14" height="73.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="465" y1="288" x2="465" y2="348" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="458.0" y="292.0" width="14" height="46.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="510" y1="332" x2="510" y2="395" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="503.0" y="338.0" width="14" height="47.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <text x="80" y="582" fill="#cbd5e1" font-size="13" font-family="Inter, Arial, sans-serif">Средний пик выше крайних вершин</text>
+    <rect x="616" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="642" y="196" fill="#fda4af" font-size="14" font-weight="700" font-family="Inter, Arial, sans-serif">ПРОБОЙ ЛИНИИ ШЕИ</text>
+    <line x1="642" y1="365" x2="1120" y2="365" stroke="#fbbf24" stroke-dasharray="6,5" stroke-width="1.4" stroke-opacity="0.85" />
+    <text x="1116" y="356" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="700" font-family="Inter, Arial, sans-serif">Key Level</text>
+    <g>
+      <line x1="667" y1="285" x2="667" y2="355" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="660.0" y="290.0" width="14" height="55.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="712" y1="340" x2="712" y2="405" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="705.0" y="345.0" width="14" height="50.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="757" y1="332" x2="757" y2="402" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="750.0" y="340.0" width="14" height="55.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="802" y1="335" x2="802" y2="395" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="795.0" y="340.0" width="14" height="45.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="847" y1="380" x2="847" y2="455" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="840.0" y="385.0" width="14" height="60.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="892" y1="440" x2="892" y2="495" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="885.0" y="445.0" width="14" height="40.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="937" y1="422" x2="937" y2="492" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="930.0" y="430.0" width="14" height="55.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="982" y1="425" x2="982" y2="485" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="975.0" y="430.0" width="14" height="45.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="1027" y1="470" x2="1027" y2="525" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="1020.0" y="475.0" width="14" height="40.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g>
+      <line x1="1072" y1="510" x2="1072" y2="550" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="1065.0" y="515.0" width="14" height="25.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <text x="642" y="582" fill="#cbd5e1" font-size="13" font-family="Inter, Arial, sans-serif">Вопрос: что означает фигура?</text>
+  </g>
+</svg>

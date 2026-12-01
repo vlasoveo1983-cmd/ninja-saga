@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+            <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" />
+      <stop offset="55%" stop-color="#0d151b" />
+      <stop offset="100%" stop-color="#160e24" />
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="#2e0f17" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#fda4af" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#be123c" stop-opacity="0.38" />
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" stroke="url(#frameGrad)" />
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#c084fc" stroke-width="1.5" />
+  </g>
+  
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowRad)" stroke="url(#frameGrad)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#c084fc" stroke-opacity="0.40" stroke-width="1.5" />
+
+    <rect x="52" y="42" width="235" height="32" rx="16" fill="#c084fc" fill-opacity="0.14" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="169.5" y="63" text-anchor="middle" fill="#fda4af" font-family="Arial, sans-serif" font-size="13" font-weight="700">ГЛАВА 4 • ПРАКТИКА</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Arial, sans-serif" font-size="25" font-weight="700">Дивергенция по RSI при новом максимуме цены</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Сравни динамику двух последовательных пиков цены и осциллятора RSI</text>
+
+    <rect x="54" y="162" width="1092" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1.2" />
+
+    <g><line x1="140" y1="395" x2="140" y2="402" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="134" y="355" width="12" height="33" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="220" y1="362" x2="220" y2="370" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="214" y="322" width="12" height="33" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="300" y1="330" x2="300" y2="355" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="294" y="322" width="12" height="23" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="380" y1="352" x2="380" y2="360" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="374" y="295" width="12" height="50" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="460" y1="302" x2="460" y2="310" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="454" y="265" width="12" height="30" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="560" y1="232" x2="560" y2="272" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="554" y="240" width="12" height="18" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="650" y1="265" x2="650" y2="305" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="644" y="258" width="12" height="37" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="740" y1="302" x2="740" y2="338" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="734" y="295" width="12" height="30" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="840" y1="332" x2="840" y2="340" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="834" y="265" width="12" height="60" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="940" y1="198" x2="940" y2="240" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="934" y="205" width="12" height="21" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="1040" y1="234" x2="1040" y2="258" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="1034" y="226" width="12" height="22" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <line x1="560" y1="240" x2="940" y2="205" stroke="#34d399" stroke-dasharray="5,4" stroke-width="1.8" />
+    <text x="560" y="222" text-anchor="middle" fill="#fda4af" font-size="11.5" font-weight="700" font-family="Arial, sans-serif">Пик 1</text>
+    <text x="940" y="187" text-anchor="middle" fill="#34d399" font-size="11.5" font-weight="700" font-family="Arial, sans-serif">Пик 2 (HH)</text>
+
+    <line x1="88" y1="415" x2="1112" y2="415" stroke="#334155" stroke-dasharray="4,4" stroke-width="1.1" />
+    <line x1="88" y1="532" x2="1112" y2="532" stroke="#334155" stroke-dasharray="4,4" stroke-width="1.1" />
+    <text x="92" y="432" fill="#94a3b8" font-size="11" font-weight="700" font-family="Arial, sans-serif">RSI</text>
+    <polyline points="140,512 220,485 300,502 380,468 460,452 560,436 650,478 740,505 840,486 940,476 1040,498" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="560" y1="436" x2="940" y2="476" stroke="#fb7185" stroke-dasharray="5,4" stroke-width="1.8" />
+    <text x="560" y="426" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="700" font-family="Arial, sans-serif">RSI: пик 1</text>
+    <text x="940" y="496" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="700" font-family="Arial, sans-serif">RSI: пик 2 (ниже)</text>
+
+    <text x="86" y="578" fill="#cbd5e1" font-size="13.5" font-family="Arial, sans-serif">Вопрос: как называется это расхождение и о каком сценарии оно предупреждает?</text>
+  </g>
+</svg>

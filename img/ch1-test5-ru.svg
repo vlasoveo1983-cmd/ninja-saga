@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+                  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="55%" stop-color="#0d151b"/>
+      <stop offset="100%" stop-color="#0d1b18"/>
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#1b2636" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b8c5d6" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#b8c5d6" stop-opacity="0.38"/>
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" stroke="url(#frameGrad)"/>
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)"/>
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#b8c5d6" stroke-opacity="0.28" stroke-width="2.5"/>
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#34d399" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)"/>
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#b8c5d6" stroke-opacity="0.28" stroke-width="2.5"/>
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#34d399" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)"  stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowBlue)"  stroke="url(#frameGrad)"/>
+    <line x1="130" y1="115" x2="130" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="220" y1="115" x2="220" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="310" y1="115" x2="310" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="400" y1="115" x2="400" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="490" y1="115" x2="490" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="580" y1="115" x2="580" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="670" y1="115" x2="670" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="760" y1="115" x2="760" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="850" y1="115" x2="850" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="940" y1="115" x2="940" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="1030" y1="115" x2="1030" y2="575" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="110" y1="145" x2="1130" y2="145" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="110" y1="217" x2="1130" y2="217" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="110" y1="289" x2="1130" y2="289" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="110" y1="361" x2="1130" y2="361" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="110" y1="433" x2="1130" y2="433" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="110" y1="505" x2="1130" y2="505" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#b8c5d6" stroke-opacity="0.22" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#34d399" stroke-width="1.5" />
+    <rect x="52" y="42" width="238" height="32" rx="16" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="171" y="63" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">ГЛАВА 1 • ТЕСТ 5</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">Контекст разных таймфреймов</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14">Старший таймфрейм сохраняет восходящий тренд, младший — локальный откат</text>
+  </g>
+  <g clip-path="url(#cardClip)">
+    <rect x="54" y="164" width="530" height="438" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#b8c5d6" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="198" fill="#ffffff" font-size="15" font-weight="700" font-family="Inter, sans-serif">СТАРШИЙ ТАЙМФРЕЙМ (Общий тренд)</text>
+    <g filter="url(#candleGlow)">
+      <line x1="92" y1="476" x2="92" y2="502.7" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="85.0" y="487.0" width="14" height="8.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="133" y1="454.85" x2="133" y2="506" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="126.0" y="462.0" width="14" height="33.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="174" y1="417" x2="174" y2="469.7" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="167.0" y="428.0" width="14" height="34.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="215" y1="420.85" x2="215" y2="459" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="208.0" y="428.0" width="14" height="20.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="256" y1="404" x2="256" y2="455.7" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="249.0" y="415.0" width="14" height="33.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="297" y1="370.85" x2="297" y2="426" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="290.0" y="378.0" width="14" height="37.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="338" y1="331" x2="338" y2="385.7" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="331.0" y="342.0" width="14" height="36.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="379" y1="334.85" x2="379" y2="376" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="372.0" y="342.0" width="14" height="23.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="420" y1="319" x2="420" y2="372.7" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="413.0" y="330.0" width="14" height="35.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="461" y1="282.85" x2="461" y2="341" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="454.0" y="290.0" width="14" height="40.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="502" y1="239" x2="502" y2="297.7" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="495.0" y="250.0" width="14" height="40.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="543" y1="214.85" x2="543" y2="261" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="536.0" y="222.0" width="14" height="28.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <text x="80" y="574" fill="#94a3b8" font-size="12.5" font-family="Inter, sans-serif">Общий восходящий тренд сохраняется.</text>
+    <rect x="616" y="164" width="530" height="438" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#b8c5d6" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="642" y="198" fill="#fcd34d" font-size="15" font-weight="700" font-family="Inter, sans-serif">МЛАДШИЙ ТАЙМФРЕЙМ (Резкий откат)</text>
+    <g filter="url(#candleGlow)">
+      <line x1="654" y1="236" x2="654" y2="262.7" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="647.0" y="247.0" width="14" height="8.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="695" y1="247.85" x2="695" y2="296" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="688.0" y="255.0" width="14" height="30.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="736" y1="274" x2="736" y2="325.7" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="729.0" y="285.0" width="14" height="33.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="777" y1="290.85" x2="777" y2="329" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="770.0" y="298.0" width="14" height="20.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="818" y1="287" x2="818" y2="342.7" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="811.0" y="298.0" width="14" height="37.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="859" y1="327.85" x2="859" y2="383" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="852.0" y="335.0" width="14" height="37.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="900" y1="361" x2="900" y2="412.7" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="893.0" y="372.0" width="14" height="33.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="941" y1="377.85" x2="941" y2="416" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="934.0" y="385.0" width="14" height="20.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="982" y1="374" x2="982" y2="429.7" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="975.0" y="385.0" width="14" height="37.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="1023" y1="414.85" x2="1023" y2="466" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="1016.0" y="422.0" width="14" height="33.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="1064" y1="444" x2="1064" y2="485.7" stroke="#fb7185" stroke-width="2" stroke-linecap="round" />
+      <rect x="1057.0" y="455.0" width="14" height="23.0" rx="2" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.5" />
+    </g>
+    <g filter="url(#candleGlow)">
+      <line x1="1105" y1="454.85" x2="1105" y2="489" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+      <rect x="1098.0" y="462.0" width="14" height="16.0" rx="2" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.5" />
+    </g>
+    <text x="642" y="574" fill="#94a3b8" font-size="12.5" font-family="Inter, sans-serif">Локальное падение ≠ глобальный разворот.</text>
+  </g>
+</svg>

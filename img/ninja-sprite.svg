@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Reusable chibi ninja sprite</title>
+  <desc>Small anime-style ninja with a hood, face mask, belt, gloves and boots. Change the kimono color using the --kimono variable.</desc>
+  <style>
+    :root {
+      --kimono: #d6ad32;
+      --kimono-dark: #8f6c18;
+      --cloth: #202633;
+      --cloth-light: #394455;
+      --skin: #e9b99a;
+      --outline: #10131b;
+      --metal: #cbd4df;
+      --accent: #f0cf69;
+    }
+    .outline { stroke: var(--outline); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+    .kimono { fill: var(--kimono); }
+    .kimono-dark { fill: var(--kimono-dark); }
+  </style>
+
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="239" rx="63" ry="9" fill="#000" opacity=".22"/>
+
+  <!-- Legs -->
+  <path class="outline" fill="var(--cloth)" d="M91 174 L151 174 L146 218 Q143 228 128 228 L108 226 Q99 223 101 213 Z"/>
+  <path class="outline" fill="var(--cloth-light)" d="M132 177 L169 183 L164 214 Q162 226 147 227 L129 222 Z"/>
+  <path class="outline" fill="var(--cloth)" d="M99 211 Q113 207 129 216 L126 232 Q124 239 112 239 L83 237 Q74 235 79 225 Z"/>
+  <path class="outline" fill="var(--cloth)" d="M143 211 Q157 207 169 214 L181 226 Q185 234 174 238 L145 239 Q134 238 135 228 Z"/>
+  <path d="M88 229 L119 231 M145 229 L174 231" stroke="var(--metal)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Body / tunic -->
+  <path class="outline kimono" d="M83 105 Q91 91 111 88 L145 88 Q166 92 174 110 L184 177 Q159 193 128 193 Q96 193 72 177 Z"/>
+  <path class="kimono-dark" d="M127 96 L151 103 L139 184 L126 187 Z"/>
+  <path d="M91 112 Q111 124 128 143 Q146 124 166 112" fill="none" stroke="#fff" stroke-opacity=".32" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Arms -->
+  <path class="outline kimono" d="M84 111 Q68 111 62 127 L48 161 Q43 174 55 180 Q66 185 73 172 L96 139 Z"/>
+  <path class="outline kimono" d="M171 111 Q188 111 194 127 L207 158 Q213 172 201 180 Q189 186 182 171 L159 139 Z"/>
+  <path class="outline" fill="var(--cloth-light)" d="M47 158 Q57 153 69 163 L63 180 Q53 187 44 177 Q39 168 47 158 Z"/>
+  <path class="outline" fill="var(--cloth-light)" d="M188 160 Q200 152 210 160 Q218 170 208 180 Q198 187 187 178 Z"/>
+
+  <!-- Belt -->
+  <path class="outline" fill="var(--cloth)" d="M76 164 Q128 178 180 164 L183 180 Q128 198 73 180 Z"/>
+  <path fill="var(--accent)" stroke="var(--outline)" stroke-width="4" d="M116 171 L140 171 L145 184 L128 195 L111 184 Z"/>
+  <path d="M128 177 L128 188" stroke="var(--outline)" stroke-width="3"/>
+
+  <!-- Hood -->
+  <path class="outline" fill="var(--cloth)" d="M73 79 Q72 29 127 22 Q183 28 184 81 L173 117 Q155 132 128 132 Q100 132 82 117 Z"/>
+  <path fill="var(--cloth-light)" d="M84 73 Q91 37 128 34 Q163 37 174 73 Q151 60 128 62 Q104 60 84 73 Z"/>
+
+  <!-- Face opening and mask -->
+  <path class="outline" fill="var(--skin)" d="M91 76 Q128 58 165 76 L160 111 Q147 127 128 127 Q108 127 96 111 Z"/>
+  <path class="outline" fill="var(--cloth-light)" d="M91 91 Q128 81 165 91 L160 113 Q145 128 128 128 Q108 126 96 113 Z"/>
+  <path d="M108 88 Q116 84 122 89 M134 89 Q142 84 150 88" fill="none" stroke="var(--outline)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M108 103 Q116 99 122 103 M134 103 Q142 99 150 103" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+
+  <!-- Headband -->
+  <path d="M78 65 Q128 48 179 66 L178 79 Q128 62 80 79 Z" fill="var(--kimono)" stroke="var(--outline)" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M174 69 Q195 63 205 77 Q191 80 181 91" fill="none" stroke="var(--kimono)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M174 69 Q195 63 205 77" fill="none" stroke="var(--outline)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M128 61 L135 70 L128 78 L121 70 Z" fill="var(--metal)" stroke="var(--outline)" stroke-width="3"/>
+
+  <!-- Small shoulder emblem -->
+  <path d="M91 130 L104 136 L98 150 L85 144 Z" fill="var(--accent)" stroke="var(--outline)" stroke-width="3"/>
+</svg>

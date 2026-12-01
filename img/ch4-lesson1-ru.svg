@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+            <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" />
+      <stop offset="55%" stop-color="#0d151b" />
+      <stop offset="100%" stop-color="#160e24" />
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="#2e0f17" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#fda4af" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#be123c" stop-opacity="0.38" />
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" stroke="url(#frameGrad)" />
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#c084fc" stroke-width="1.5" />
+  </g>
+  
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)" />
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowRad)" stroke="url(#frameGrad)" />
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#c084fc" stroke-opacity="0.40" stroke-width="1.5" />
+
+    <rect x="52" y="42" width="235" height="32" rx="16" fill="#c084fc" fill-opacity="0.14" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="169.5" y="63" text-anchor="middle" fill="#fda4af" font-family="Arial, sans-serif" font-size="13" font-weight="700">ГЛАВА 4 • УРОК 1</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Arial, sans-serif" font-size="25" font-weight="700">Ослабление тренда: структура максимумов и минимумов</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">На тренде видно, когда импульсы слабеют, минимумы повышаются или ломаются</text>
+
+    
+    <rect x="54" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="196" fill="#fda4af" font-size="14" font-weight="700" font-family="Arial, sans-serif">ЗДОРОВЫЙ ТРЕНД -&gt; ПРОДОЛЖЕНИЕ</text>
+
+    <g><line x1="85" y1="465" x2="85" y2="495" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="79" y="455" width="12" height="20" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="105" y1="450" x2="105" y2="485" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="99" y="445" width="12" height="30" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="135" y1="395" x2="135" y2="452" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="129" y="385" width="12" height="60" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="155" y1="365" x2="155" y2="392" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="149" y="355" width="12" height="30" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="175" y1="350" x2="175" y2="388" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="169" y="355" width="12" height="20" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="205" y1="382" x2="205" y2="422" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="199" y="375" width="12" height="37" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="225" y1="395" x2="225" y2="425" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="219" y="392" width="12" height="20" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="265" y1="320" x2="265" y2="398" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="259" y="310" width="12" height="82" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="285" y1="285" x2="285" y2="318" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="279" y="272" width="12" height="38" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="305" y1="265" x2="305" y2="310" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="299" y="272" width="12" height="26" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="340" y1="308" x2="340" y2="360" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="334" y="298" width="12" height="50" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="365" y1="338" x2="365" y2="365" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="359" y="342" width="12" height="6" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="415" y1="265" x2="415" y2="348" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="409" y="255" width="12" height="87" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="445" y1="225" x2="445" y2="262" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="439" y="212" width="12" height="43" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="465" y1="205" x2="465" y2="250" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="459" y="212" width="12" height="26" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="495" y1="245" x2="495" y2="290" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="489" y="238" width="12" height="40" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="515" y1="268" x2="515" y2="295" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="509" y="265" width="12" height="13" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <circle cx="175" cy="350" r="14" fill="none" stroke="#34d399" stroke-width="1.5" />
+    <circle cx="305" cy="265" r="14" fill="none" stroke="#34d399" stroke-width="1.5" />
+    <circle cx="465" cy="205" r="14" fill="none" stroke="#34d399" stroke-width="1.5" />
+    <circle cx="105" cy="485" r="14" fill="none" stroke="#fda4af" stroke-dasharray="3,2" stroke-width="1.5" />
+    <circle cx="225" cy="425" r="14" fill="none" stroke="#fda4af" stroke-dasharray="3,2" stroke-width="1.5" />
+    <circle cx="365" cy="365" r="14" fill="none" stroke="#fda4af" stroke-dasharray="3,2" stroke-width="1.5" />
+    <polyline points="175,350 305,265 465,205" fill="none" stroke="#34d399" stroke-dasharray="4,3" stroke-width="1.6" />
+    <polyline points="105,485 225,425 365,365" fill="none" stroke="#fda4af" stroke-dasharray="4,3" stroke-width="1.6" />
+    <text x="305" y="242" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700" font-family="Arial, sans-serif">Выше максимумы</text>
+    <text x="225" y="452" text-anchor="middle" fill="#fda4af" font-size="11" font-weight="700" font-family="Arial, sans-serif">Выше минимумы</text>
+    <text x="80" y="582" fill="#cbd5e1" font-size="13" font-family="Arial, sans-serif">Последовательно выше максимумы и минимумы держат тренд</text>
+
+    
+    <rect x="616" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="642" y="196" fill="#fda4af" font-size="14" font-weight="700" font-family="Arial, sans-serif">ОСЛАБЛЕНИЕ -&gt; СЛОМ СТРУКТУРЫ</text>
+    <line x1="642" y1="355" x2="1120" y2="355" stroke="#fbbf24" stroke-dasharray="6,5" stroke-width="1.4" />
+
+    <g><line x1="645" y1="455" x2="645" y2="485" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="639" y="445" width="12" height="23" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="665" y1="442" x2="665" y2="480" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="659" y="438" width="12" height="30" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="705" y1="375" x2="705" y2="445" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="699" y="365" width="12" height="73" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="735" y1="335" x2="735" y2="378" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="729" y="360" width="12" height="5" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="765" y1="368" x2="765" y2="408" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="759" y="360" width="12" height="38" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="785" y1="385" x2="785" y2="415" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="779" y="392" width="12" height="6" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="825" y1="295" x2="825" y2="398" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="819" y="285" width="12" height="107" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="865" y1="235" x2="865" y2="295" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="859" y="255" width="12" height="30" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="895" y1="268" x2="895" y2="338" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="889" y="255" width="12" height="70" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="925" y1="318" x2="925" y2="355" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="919" y="325" width="12" height="4" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="965" y1="255" x2="965" y2="335" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="959" y="245" width="12" height="83" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="995" y1="218" x2="995" y2="265" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="989" y="245" width="12" height="7" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="1025" y1="262" x2="1025" y2="358" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="1019" y="252" width="12" height="93" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="1055" y1="352" x2="1055" y2="432" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="1049" y="345" width="12" height="73" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="1085" y1="412" x2="1085" y2="482" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="1079" y="418" width="12" height="50" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="1115" y1="462" x2="1115" y2="518" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="1109" y="468" width="12" height="37" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <circle cx="865" cy="235" r="14" fill="none" stroke="#fbbf24" stroke-width="1.5" />
+    <circle cx="995" cy="218" r="14" fill="none" stroke="#fb7185" stroke-width="1.5" />
+    <circle cx="925" cy="355" r="14" fill="none" stroke="#fbbf24" stroke-dasharray="3,2" stroke-width="1.5" />
+    <circle cx="1055" cy="432" r="14" fill="none" stroke="#fb7185" stroke-width="1.5" />
+    <text x="995" y="196" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="700" font-family="Arial, sans-serif">Слабее импульс / не обновл.</text>
+    <text x="1055" y="458" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="700" font-family="Arial, sans-serif">Минимум ниже</text>
+    <text x="1116" y="345" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="700" font-family="Arial, sans-serif">Смена тренда</text>
+    <text x="642" y="582" fill="#cbd5e1" font-size="13" font-family="Arial, sans-serif">Затухание импульса и пробой минимума сигнализируют о сломе</text>
+  </g>
+</svg>

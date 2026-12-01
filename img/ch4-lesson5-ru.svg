@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+            <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="55%" stop-color="#0d151b"/>
+      <stop offset="100%" stop-color="#160e24"/>
+    </linearGradient>
+    <radialGradient id="glowOlive" cx="76%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#2e0f17" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#fda4af" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#be123c" stop-opacity="0.38"/>
+    </linearGradient>
+    <filter id="candleGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="675" rx="28" stroke="url(#frameGrad)"/>
+    </clipPath>
+  </defs>
+  <g id="chapterBackdrop" clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)" stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowOlive)" stroke="url(#frameGrad)"/>
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="2.5"/>
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#c084fc" stroke-width="1.5"/>
+  </g>
+  
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="675" fill="url(#bgGrad)"  stroke="url(#frameGrad)"/>
+    <rect x="0" y="0" width="1200" height="675" fill="url(#glowRad)"  stroke="url(#frameGrad)"/>
+    <path d="M -20 555 C 150 465, 310 595, 520 585 C 740 575, 895 450, 1085 470 C 1150 477, 1185 505, 1220 535" fill="none" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="2.5" />
+    <rect x="16" y="16" width="1168" height="643" rx="20" fill="none" stroke="#c084fc" stroke-opacity="0.40" stroke-width="1.5" />
+
+    <rect x="52" y="42" width="235" height="32" rx="16" fill="#c084fc" fill-opacity="0.14" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="169.5" y="63" text-anchor="middle" fill="#fda4af" font-family="Arial, sans-serif" font-size="13" font-weight="700">ГЛАВА 4 • УРОК 5</text>
+    <text x="54" y="106" fill="#f8fafc" font-family="Arial, sans-serif" font-size="25" font-weight="700">Дивергенция — предупреждение, а не приказ</text>
+    <text x="54" y="132" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Дивергенция цены и осциллятора требует подтверждения самой ценой</text>
+
+    <!-- LEFT CARD: WARNING ONLY (NO PRICE BREAK YET) -->
+    <rect x="54" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="80" y="196" fill="#fda4af" font-size="14" font-weight="700" font-family="Arial, sans-serif">ДИВЕРГЕНЦИЯ: НОВЫЙ ПИК БЕЗ ПОДТВЕРЖДЕНИЯ</text>
+    <line x1="76" y1="390" x2="562" y2="390" stroke="#334155" stroke-width="1.2" />
+    <text x="80" y="408" fill="#94a3b8" font-size="11" font-weight="700" font-family="Arial, sans-serif">RSI</text>
+
+    <g><line x1="95" y1="358" x2="95" y2="370" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="89" y="320" width="12" height="28" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="135" y1="328" x2="135" y2="340" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="129" y="288" width="12" height="32" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="175" y1="298" x2="175" y2="310" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="169" y="255" width="12" height="33" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="215" y1="235" x2="215" y2="285" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="209" y="245" width="12" height="27" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="255" y1="282" x2="255" y2="310" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="249" y="272" width="12" height="24" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="295" y1="302" x2="295" y2="315" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="289" y="268" width="12" height="28" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="335" y1="275" x2="335" y2="288" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="329" y="248" width="12" height="20" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="375" y1="255" x2="375" y2="285" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="369" y="248" width="12" height="22" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="405" y1="276" x2="405" y2="290" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="399" y="236" width="12" height="34" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="435" y1="212" x2="435" y2="272" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="429" y="222" width="12" height="36" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="475" y1="265" x2="475" y2="298" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="469" y="258" width="12" height="27" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="515" y1="292" x2="515" y2="318" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="509" y="285" width="12" height="20" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <line x1="215" y1="235" x2="435" y2="212" stroke="#34d399" stroke-dasharray="5,4" stroke-width="2" />
+    <text x="435" y="198" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700" font-family="Arial, sans-serif">Цена: новый максимум</text>
+
+    <line x1="80" y1="425" x2="558" y2="425" stroke="#334155" stroke-dasharray="4,4" stroke-width="1" />
+    <line x1="80" y1="538" x2="558" y2="538" stroke="#334155" stroke-dasharray="4,4" stroke-width="1" />
+    <polyline points="95,518 135,488 175,465 215,435 255,470 295,485 335,468 375,480 405,466 435,458 475,478 515,492" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="215" y1="435" x2="435" y2="458" stroke="#fb7185" stroke-dasharray="5,4" stroke-width="2" />
+    <text x="435" y="478" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="700" font-family="Arial, sans-serif">RSI: пик ниже</text>
+    <text x="80" y="582" fill="#cbd5e1" font-size="13" font-family="Arial, sans-serif">Осциллятор предупреждает, но разворот ещё не подтверждён</text>
+
+    <!-- RIGHT CARD: PRICE CONFIRMATION -->
+    <rect x="616" y="162" width="530" height="445" rx="16" fill="#0c151b" fill-opacity="0.78" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1.2" />
+    <text x="642" y="196" fill="#fda4af" font-size="14" font-weight="700" font-family="Arial, sans-serif">ПОДТВЕРЖДЕНИЕ ЦЕНОЙ (ПРОБОЙ УРОВНЯ)</text>
+    <line x1="642" y1="305" x2="1120" y2="305" stroke="#fbbf24" stroke-dasharray="6,5" stroke-width="1.5" />
+    <text x="1116" y="295" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="700" font-family="Arial, sans-serif">Триггер: пробой структуры</text>
+
+    <g><line x1="655" y1="278" x2="655" y2="290" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="649" y="248" width="12" height="22" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="695" y1="255" x2="695" y2="285" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="689" y="248" width="12" height="22" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="725" y1="276" x2="725" y2="290" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="719" y="236" width="12" height="34" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="755" y1="215" x2="755" y2="275" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="749" y="225" width="12" height="37" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="795" y1="270" x2="795" y2="304" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="789" y="262" width="12" height="33" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="835" y1="302" x2="835" y2="312" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="829" y="278" width="12" height="17" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="875" y1="286" x2="875" y2="314" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="869" y="278" width="12" height="24" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="915" y1="310" x2="915" y2="350" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="909" y="302" width="12" height="36" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="955" y1="342" x2="955" y2="385" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="949" y="338" width="12" height="34" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="995" y1="378" x2="995" y2="390" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" /><rect x="989" y="362" width="12" height="10" rx="1.5" fill="#10b981" fill-opacity="0.88" stroke="#34d399" stroke-width="1.3" /></g>
+    <g><line x1="1035" y1="368" x2="1035" y2="408" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="1029" y="362" width="12" height="33" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <g><line x1="1075" y1="402" x2="1075" y2="438" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" /><rect x="1069" y="395" width="12" height="30" rx="1.5" fill="#f43f5e" fill-opacity="0.88" stroke="#fb7185" stroke-width="1.3" /></g>
+    <circle cx="915" cy="305" r="5" fill="#fb7185" />
+    <text x="642" y="582" fill="#cbd5e1" font-size="13" font-family="Arial, sans-serif">Вход только после слома поддержки / подтверждения ценой</text>
+  </g>
+</svg>
